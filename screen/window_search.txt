@@ -1,0 +1,92 @@
+block | sheet | column | rows | claimed cells | offset | windows that fit | mean windows that fit after shuffling
+1 | SOD | G | 3-27 | 13 | 356 | 1 | 0.000
+2 | SOD | H | 3-27 | 7 | 386 | 1 | 0.000
+3 | SOD | I | 3-27 | 12 | 416 | 1 | 0.000
+4 | SOD | B | 3-27 | 8 | 441 | 1 | 0.000
+5 | SOD | C | 3-27 | 6 | 471 | 1 | 0.000
+6 | SOD | D | 3-27 | 3 | 501 | 1 | 0.233
+7 | NO | C | 3-27 | 13 | 30 | 1 | 0.000
+8 | NO | D | 3-27 | 10 | 55 | 1 | 0.000
+9 | NO | I | 3-27 | 20 | 150 | 1 | 0.000
+10 | NO | J | 3-27 | 17 | 175 | 1 | 0.000
+11 | NO | K | 3-27 | 19 | 200 | 1 | 0.000
+12 | TNF-A | C | 3-27 | 22 | 180 | 1 | 0.000
+13 | TNF-A | D | 3-27 | 19 | 205 | 1 | 0.000
+14 | TNF-A | E | 3-27 | 19 | 230 | 1 | 0.000
+15 | TNF-A | I | 3-27 | 25 | 255 | 1 | 0.000
+16 | TNF-A | J | 3-27 | 21 | 280 | 1 | 0.000
+17 | TNF-A | K | 3-27 | 17 | 305 | 1 | 0.000
+18 | Myocardial enzym | C | 2-26 | 11 | 1875 | 1 | 0.000
+19 | Myocardial enzym | M | 2-26 | 25 | 1900 | 1 | 0.000
+20 | Myocardial enzym | D | 2-26 | 10 | 1915 | 1 | 0.000
+21 | Myocardial enzym | N | 2-26 | 25 | 1940 | 1 | 0.000
+22 | Myocardial enzym | O | 2-26 | 25 | 1979 | 1 | 0.000
+23 | Myocardial enzym | G | 2-26 | 7 | 1994 | 1 | 0.000
+24 | Myocardial enzym | Q | 2-26 | 25 | 2019 | 1 | 0.000
+25 | Myocardial enzym | H | 2-26 | 9 | 2034 | 1 | 0.000
+26 | Myocardial enzym | R | 2-26 | 25 | 2059 | 1 | 0.000
+27 | Myocardial enzym | I | 2-26 | 9 | 2074 | 1 | 0.000
+28 | Myocardial enzym | S | 2-26 | 25 | 2099 | 1 | 0.000
+29 | Inflammatory plasma markers | C | 3-27 | 10 | 2115 | 1 | 0.000
+30 | Inflammatory plasma markers | D | 3-27 | 10 | 2125 | 1 | 0.000
+31 | Inflammatory plasma markers | E | 3-27 | 10 | 2135 | 1 | 0.000
+32 | Inflammatory plasma markers | G | 3-27 | 10 | 2145 | 1 | 0.000
+33 | Inflammatory plasma markers | H | 3-27 | 8 | 2155 | 1 | 0.000
+34 | Inflammatory plasma markers | C | 32-56 | 10 | 2175 | 1 | 0.000
+35 | Inflammatory plasma markers | D | 32-56 | 10 | 2185 | 1 | 0.000
+36 | Inflammatory plasma markers | E | 32-56 | 9 | 2195 | 1 | 0.000
+37 | Inflammatory plasma markers | G | 32-56 | 10 | 2205 | 1 | 0.000
+38 | Inflammatory plasma markers | H | 32-56 | 10 | 2215 | 1 | 0.000
+39 | Inflammatory plasma markers | I | 32-56 | 8 | 2225 | 1 | 0.000
+40 | EF and GLS | G | 2-26 | 16 | 921 | 1 | 0.000
+41 | EF and GLS | P | 2-26 | 16 | 938 | 1 | 0.000
+42 | EF and GLS | H | 2-26 | 16 | 961 | 1 | 0.000
+43 | EF and GLS | Q | 2-26 | 16 | 978 | 1 | 0.000
+44 | EF and GLS | I | 2-26 | 16 | 1001 | 1 | 0.000
+45 | EF and GLS | R | 2-26 | 16 | 1018 | 1 | 0.000
+
+windows tried but not claimed: sheet | column | rows | offset | cells reproduced by the best line a + b*z at the printed precision | note
+NO | E | 3-27 | 80 | 4 of 25 | treatment 6 months; the pattern 30, 55, ... predicts 80
+Inflammatory plasma markers | I | 3-27 | 2165 | 6 of 25 | IL-10 treatment 6 months; block of 10 after H, row 18 at 2180
+Myocardial enzym | E | 2-26 | 1955 | 10 of 25 | CK-MB treatment 6 months; the pattern 1875, 1915, ... predicts 1955
+
+10-row stretches (any 10 consecutive rows of the column) that fit a line a + b*z of some window of the first 16000 draws:
+sheet | column | note | tolerance 0.5 | tolerance 0.05 | tolerance 0.005
+EF and GLS | C | treatment EF | 0 | 0 | 0
+EF and GLS | D | treatment EF | 0 | 0 | 0
+EF and GLS | E | treatment EF | 0 | 0 | 0
+EF and GLS | M | placebo EF | 0 | 0 | 0
+EF and GLS | N | placebo EF | 0 | 0 | 0
+EF and GLS | O | placebo EF | 0 | 0 | 0
+Myocardial enzym | E | treatment CK-MB, 6 months | 0 | 0 | 0
+Myocardial enzym | C | BNP (rows 33-57) | 0 | 0 | 0
+Myocardial enzym | D | BNP (rows 33-57) | 0 | 0 | 0
+Myocardial enzym | E | BNP (rows 33-57) | 0 | 0 | 0
+Myocardial enzym | I | BNP (rows 33-57) | 0 | 0 | 0
+Myocardial enzym | J | BNP (rows 33-57) | 0 | 0 | 0
+Myocardial enzym | K | BNP (rows 33-57) | 0 | 0 | 0
+NO | E | treatment NO, 6 months | 0 | 0 | 0
+Inflammatory plasma markers | I | treatment IL-10, 6 months (rows 3-27) | 0 | 0 | 0
+
+derived columns: marker, group | series tried | windows of 25 draws that fit | largest tolerance (= rounding error of the printed columns)
+EF, placebo (EF and GLS) | 6 series | 0 | largest tolerance 0.55 (too wide to be informative)
+EF, treatment (EF and GLS) | 6 series | 0 | largest tolerance 0.055
+GLS, placebo (EF and GLS) | 6 series | 0 | largest tolerance 0.01
+GLS, treatment (EF and GLS) | 6 series | 0 | largest tolerance 0.01
+IL-10, placebo (Inflammatory plasma markers) | 6 series | 0 | largest tolerance 0.01
+IL-10, treatment (Inflammatory plasma markers) | 6 series | 0 | largest tolerance 0.01
+IL-6, placebo (Inflammatory plasma markers) | 6 series | 0 | largest tolerance 1 (too wide to be informative)
+IL-6, treatment (Inflammatory plasma markers) | 6 series | 0 | largest tolerance 0.55 (too wide to be informative)
+BNP, placebo (Myocardial enzym) | 6 series | 0 | largest tolerance 2.46 (too wide to be informative)
+BNP, treatment (Myocardial enzym) | 6 series | 0 | largest tolerance 0.16 (too wide to be informative)
+CK-MB, placebo (Myocardial enzym) | 6 series | 71 | largest tolerance 1.62 (too wide to be informative)
+CK-MB, treatment (Myocardial enzym) | 6 series | 456 | largest tolerance 1.12 (too wide to be informative)
+LDH, placebo (Myocardial enzym) | 6 series | 0 | largest tolerance 1 (too wide to be informative)
+LDH, treatment (Myocardial enzym) | 6 series | 0 | largest tolerance 1 (too wide to be informative)
+NO, placebo (NO) | 6 series | 0 | largest tolerance 0.01
+NO, treatment (NO) | 6 series | 0 | largest tolerance 0.01
+SOD, placebo (SOD) | 6 series | 0 | largest tolerance 2e-09
+SOD, treatment (SOD) | 6 series | 0 | largest tolerance 2e-09
+TNF-a, placebo (TNF-A) | 6 series | 0 | largest tolerance 0.01
+TNF-a, treatment (TNF-A) | 6 series | 0 | largest tolerance 0.01
+120 derived series tried, 527 windows fit

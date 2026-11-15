@@ -1,0 +1,1501 @@
+sheet,cell,group,id,marker,time_header,time_index,value
+EF and GLS,C2,试验组,1,EF,入组时EF,0,66
+EF and GLS,C3,试验组,2,EF,入组时EF,0,64
+EF and GLS,C4,试验组,3,EF,入组时EF,0,70
+EF and GLS,C5,试验组,4,EF,入组时EF,0,59
+EF and GLS,C6,试验组,5,EF,入组时EF,0,66
+EF and GLS,C7,试验组,6,EF,入组时EF,0,65
+EF and GLS,C8,试验组,7,EF,入组时EF,0,65
+EF and GLS,C9,试验组,8,EF,入组时EF,0,70
+EF and GLS,C10,试验组,9,EF,入组时EF,0,72
+EF and GLS,C11,试验组,10,EF,入组时EF,0,68
+EF and GLS,C12,试验组,11,EF,入组时EF,0,71
+EF and GLS,C13,试验组,12,EF,入组时EF,0,67.13
+EF and GLS,C14,试验组,13,EF,入组时EF,0,68.13
+EF and GLS,C15,试验组,14,EF,入组时EF,0,65.13
+EF and GLS,C16,试验组,15,EF,入组时EF,0,60
+EF and GLS,C17,试验组,16,EF,入组时EF,0,67.13
+EF and GLS,C18,试验组,17,EF,入组时EF,0,66
+EF and GLS,C19,试验组,18,EF,入组时EF,0,68.13
+EF and GLS,C20,试验组,19,EF,入组时EF,0,67.13
+EF and GLS,C21,试验组,20,EF,入组时EF,0,66.13
+EF and GLS,C22,试验组,21,EF,入组时EF,0,65.13
+EF and GLS,C23,试验组,22,EF,入组时EF,0,68.13
+EF and GLS,C24,试验组,23,EF,入组时EF,0,62.13
+EF and GLS,C25,试验组,24,EF,入组时EF,0,66.13
+EF and GLS,C26,试验组,25,EF,入组时EF,0,66.13
+EF and GLS,D2,试验组,1,EF,3个月EF,1,64
+EF and GLS,D3,试验组,2,EF,3个月EF,1,67.5
+EF and GLS,D4,试验组,3,EF,3个月EF,1,67
+EF and GLS,D5,试验组,4,EF,3个月EF,1,67
+EF and GLS,D6,试验组,5,EF,3个月EF,1,66
+EF and GLS,D7,试验组,6,EF,3个月EF,1,65
+EF and GLS,D8,试验组,7,EF,3个月EF,1,63
+EF and GLS,D9,试验组,8,EF,3个月EF,1,73
+EF and GLS,D10,试验组,9,EF,3个月EF,1,68
+EF and GLS,D11,试验组,10,EF,3个月EF,1,64.1
+EF and GLS,D12,试验组,11,EF,3个月EF,1,68
+EF and GLS,D13,试验组,12,EF,3个月EF,1,70.1
+EF and GLS,D14,试验组,13,EF,3个月EF,1,68.1
+EF and GLS,D15,试验组,14,EF,3个月EF,1,64.1
+EF and GLS,D16,试验组,15,EF,3个月EF,1,62.1
+EF and GLS,D17,试验组,16,EF,3个月EF,1,66.1
+EF and GLS,D18,试验组,17,EF,3个月EF,1,65
+EF and GLS,D19,试验组,18,EF,3个月EF,1,69.1
+EF and GLS,D20,试验组,19,EF,3个月EF,1,67.1
+EF and GLS,D21,试验组,20,EF,3个月EF,1,65.1
+EF and GLS,D22,试验组,21,EF,3个月EF,1,68.1
+EF and GLS,D23,试验组,22,EF,3个月EF,1,65.1
+EF and GLS,D24,试验组,23,EF,3个月EF,1,65.1
+EF and GLS,D25,试验组,24,EF,3个月EF,1,66.1
+EF and GLS,D26,试验组,25,EF,3个月EF,1,64.1
+EF and GLS,E2,试验组,1,EF,6个月EF,2,60
+EF and GLS,E3,试验组,2,EF,6个月EF,2,61
+EF and GLS,E4,试验组,3,EF,6个月EF,2,68
+EF and GLS,E5,试验组,4,EF,6个月EF,2,69
+EF and GLS,E6,试验组,5,EF,6个月EF,2,63
+EF and GLS,E7,试验组,6,EF,6个月EF,2,66
+EF and GLS,E8,试验组,7,EF,6个月EF,2,61
+EF and GLS,E9,试验组,8,EF,6个月EF,2,68
+EF and GLS,E10,试验组,9,EF,6个月EF,2,68
+EF and GLS,E11,试验组,10,EF,6个月EF,2,63.11
+EF and GLS,E12,试验组,11,EF,6个月EF,2,66
+EF and GLS,E13,试验组,12,EF,6个月EF,2,65
+EF and GLS,E14,试验组,13,EF,6个月EF,2,66.11
+EF and GLS,E15,试验组,14,EF,6个月EF,2,65
+EF and GLS,E16,试验组,15,EF,6个月EF,2,63.11
+EF and GLS,E17,试验组,16,EF,6个月EF,2,65
+EF and GLS,E18,试验组,17,EF,6个月EF,2,66.11
+EF and GLS,E19,试验组,18,EF,6个月EF,2,69.11
+EF and GLS,E20,试验组,19,EF,6个月EF,2,63.11
+EF and GLS,E21,试验组,20,EF,6个月EF,2,66.11
+EF and GLS,E22,试验组,21,EF,6个月EF,2,63.11
+EF and GLS,E23,试验组,22,EF,6个月EF,2,65.11
+EF and GLS,E24,试验组,23,EF,6个月EF,2,69.11
+EF and GLS,E25,试验组,24,EF,6个月EF,2,65.11
+EF and GLS,E26,试验组,25,EF,6个月EF,2,61.11
+EF and GLS,G2,试验组,1,GLS,入组时GLS,0,21.5
+EF and GLS,G3,试验组,2,GLS,入组时GLS,0,22.8
+EF and GLS,G4,试验组,3,GLS,入组时GLS,0,23.1
+EF and GLS,G5,试验组,4,GLS,入组时GLS,0,19
+EF and GLS,G6,试验组,5,GLS,入组时GLS,0,20.5
+EF and GLS,G7,试验组,6,GLS,入组时GLS,0,24
+EF and GLS,G8,试验组,7,GLS,入组时GLS,0,20.8
+EF and GLS,G9,试验组,8,GLS,入组时GLS,0,21.5
+EF and GLS,G10,试验组,9,GLS,入组时GLS,0,20.8
+EF and GLS,G11,试验组,10,GLS,入组时GLS,0,20.66
+EF and GLS,G12,试验组,11,GLS,入组时GLS,0,20.66
+EF and GLS,G13,试验组,12,GLS,入组时GLS,0,22.76
+EF and GLS,G14,试验组,13,GLS,入组时GLS,0,20.56
+EF and GLS,G15,试验组,14,GLS,入组时GLS,0,20.06
+EF and GLS,G16,试验组,15,GLS,入组时GLS,0,21.66
+EF and GLS,G17,试验组,16,GLS,入组时GLS,0,23.56
+EF and GLS,G18,试验组,17,GLS,入组时GLS,0,21.46
+EF and GLS,G19,试验组,18,GLS,入组时GLS,0,21.76
+EF and GLS,G20,试验组,19,GLS,入组时GLS,0,20.46
+EF and GLS,G21,试验组,20,GLS,入组时GLS,0,23.16
+EF and GLS,G22,试验组,21,GLS,入组时GLS,0,21.56
+EF and GLS,G23,试验组,22,GLS,入组时GLS,0,21.96
+EF and GLS,G24,试验组,23,GLS,入组时GLS,0,20.46
+EF and GLS,G25,试验组,24,GLS,入组时GLS,0,22.36
+EF and GLS,G26,试验组,25,GLS,入组时GLS,0,21.86
+EF and GLS,H2,试验组,1,GLS,3个月GLS,1,19.5
+EF and GLS,H3,试验组,2,GLS,3个月GLS,1,24.4
+EF and GLS,H4,试验组,3,GLS,3个月GLS,1,20.6
+EF and GLS,H5,试验组,4,GLS,3个月GLS,1,19
+EF and GLS,H6,试验组,5,GLS,3个月GLS,1,23.8
+EF and GLS,H7,试验组,6,GLS,3个月GLS,1,22.3
+EF and GLS,H8,试验组,7,GLS,3个月GLS,1,17.5
+EF and GLS,H9,试验组,8,GLS,3个月GLS,1,20.2
+EF and GLS,H10,试验组,9,GLS,3个月GLS,1,19.4
+EF and GLS,H11,试验组,10,GLS,3个月GLS,1,18.76
+EF and GLS,H12,试验组,11,GLS,3个月GLS,1,21.46
+EF and GLS,H13,试验组,12,GLS,3个月GLS,1,18.46
+EF and GLS,H14,试验组,13,GLS,3个月GLS,1,22.16
+EF and GLS,H15,试验组,14,GLS,3个月GLS,1,21.36
+EF and GLS,H16,试验组,15,GLS,3个月GLS,1,20.36
+EF and GLS,H17,试验组,16,GLS,3个月GLS,1,19.86
+EF and GLS,H18,试验组,17,GLS,3个月GLS,1,20.56
+EF and GLS,H19,试验组,18,GLS,3个月GLS,1,26.86
+EF and GLS,H20,试验组,19,GLS,3个月GLS,1,19.56
+EF and GLS,H21,试验组,20,GLS,3个月GLS,1,16.66
+EF and GLS,H22,试验组,21,GLS,3个月GLS,1,23.66
+EF and GLS,H23,试验组,22,GLS,3个月GLS,1,21.06
+EF and GLS,H24,试验组,23,GLS,3个月GLS,1,18.56
+EF and GLS,H25,试验组,24,GLS,3个月GLS,1,25.06
+EF and GLS,H26,试验组,25,GLS,3个月GLS,1,20.96
+EF and GLS,I2,试验组,1,GLS,6个月GLS,2,19.1
+EF and GLS,I3,试验组,2,GLS,6个月GLS,2,21.75
+EF and GLS,I4,试验组,3,GLS,6个月GLS,2,19.7
+EF and GLS,I5,试验组,4,GLS,6个月GLS,2,20
+EF and GLS,I6,试验组,5,GLS,6个月GLS,2,19.5
+EF and GLS,I7,试验组,6,GLS,6个月GLS,2,21.9
+EF and GLS,I8,试验组,7,GLS,6个月GLS,2,21.2
+EF and GLS,I9,试验组,8,GLS,6个月GLS,2,19.1
+EF and GLS,I10,试验组,9,GLS,6个月GLS,2,17.3
+EF and GLS,I11,试验组,10,GLS,6个月GLS,2,19.45
+EF and GLS,I12,试验组,11,GLS,6个月GLS,2,20.15
+EF and GLS,I13,试验组,12,GLS,6个月GLS,2,17.25
+EF and GLS,I14,试验组,13,GLS,6个月GLS,2,20.35
+EF and GLS,I15,试验组,14,GLS,6个月GLS,2,21.75
+EF and GLS,I16,试验组,15,GLS,6个月GLS,2,20.85
+EF and GLS,I17,试验组,16,GLS,6个月GLS,2,20.75
+EF and GLS,I18,试验组,17,GLS,6个月GLS,2,19.65
+EF and GLS,I19,试验组,18,GLS,6个月GLS,2,20.05
+EF and GLS,I20,试验组,19,GLS,6个月GLS,2,20.05
+EF and GLS,I21,试验组,20,GLS,6个月GLS,2,19.95
+EF and GLS,I22,试验组,21,GLS,6个月GLS,2,19.05
+EF and GLS,I23,试验组,22,GLS,6个月GLS,2,19.45
+EF and GLS,I24,试验组,23,GLS,6个月GLS,2,19.65
+EF and GLS,I25,试验组,24,GLS,6个月GLS,2,19.35
+EF and GLS,I26,试验组,25,GLS,6个月GLS,2,20.65
+EF and GLS,M2,对照组,1,EF,入组时EF,0,69
+EF and GLS,M3,对照组,2,EF,入组时EF,0,63
+EF and GLS,M4,对照组,3,EF,入组时EF,0,70
+EF and GLS,M5,对照组,4,EF,入组时EF,0,67
+EF and GLS,M6,对照组,5,EF,入组时EF,0,69
+EF and GLS,M7,对照组,6,EF,入组时EF,0,67
+EF and GLS,M8,对照组,7,EF,入组时EF,0,69
+EF and GLS,M9,对照组,8,EF,入组时EF,0,62
+EF and GLS,M10,对照组,9,EF,入组时EF,0,64.9
+EF and GLS,M11,对照组,10,EF,入组时EF,0,67
+EF and GLS,M12,对照组,11,EF,入组时EF,0,66
+EF and GLS,M13,对照组,12,EF,入组时EF,0,68.9
+EF and GLS,M14,对照组,13,EF,入组时EF,0,67
+EF and GLS,M15,对照组,14,EF,入组时EF,0,66.9
+EF and GLS,M16,对照组,15,EF,入组时EF,0,67.9
+EF and GLS,M17,对照组,16,EF,入组时EF,0,64
+EF and GLS,M18,对照组,17,EF,入组时EF,0,66.9
+EF and GLS,M19,对照组,18,EF,入组时EF,0,68
+EF and GLS,M20,对照组,19,EF,入组时EF,0,63.9
+EF and GLS,M21,对照组,20,EF,入组时EF,0,68
+EF and GLS,M22,对照组,21,EF,入组时EF,0,63.9
+EF and GLS,M23,对照组,22,EF,入组时EF,0,62
+EF and GLS,M24,对照组,23,EF,入组时EF,0,71.9
+EF and GLS,M25,对照组,24,EF,入组时EF,0,66.9
+EF and GLS,M26,对照组,25,EF,入组时EF,0,68.9
+EF and GLS,N2,对照组,1,EF,3个月EF,1,67
+EF and GLS,N3,对照组,2,EF,3个月EF,1,63
+EF and GLS,N4,对照组,3,EF,3个月EF,1,65
+EF and GLS,N5,对照组,4,EF,3个月EF,1,65
+EF and GLS,N6,对照组,5,EF,3个月EF,1,69
+EF and GLS,N7,对照组,6,EF,3个月EF,1,63
+EF and GLS,N8,对照组,7,EF,3个月EF,1,71
+EF and GLS,N9,对照组,8,EF,3个月EF,1,62
+EF and GLS,N10,对照组,9,EF,3个月EF,1,66.01
+EF and GLS,N11,对照组,10,EF,3个月EF,1,65
+EF and GLS,N12,对照组,11,EF,3个月EF,1,66.01
+EF and GLS,N13,对照组,12,EF,3个月EF,1,65.01
+EF and GLS,N14,对照组,13,EF,3个月EF,1,65.01
+EF and GLS,N15,对照组,14,EF,3个月EF,1,65.01
+EF and GLS,N16,对照组,15,EF,3个月EF,1,69.01
+EF and GLS,N17,对照组,16,EF,3个月EF,1,68.01
+EF and GLS,N18,对照组,17,EF,3个月EF,1,66.01
+EF and GLS,N19,对照组,18,EF,3个月EF,1,65
+EF and GLS,N20,对照组,19,EF,3个月EF,1,63.01
+EF and GLS,N21,对照组,20,EF,3个月EF,1,64
+EF and GLS,N22,对照组,21,EF,3个月EF,1,64
+EF and GLS,N23,对照组,22,EF,3个月EF,1,68.01
+EF and GLS,N24,对照组,23,EF,3个月EF,1,70
+EF and GLS,N25,对照组,24,EF,3个月EF,1,64.01
+EF and GLS,N26,对照组,25,EF,3个月EF,1,64.01
+EF and GLS,O2,对照组,1,EF,6个月EF,2,66
+EF and GLS,O3,对照组,2,EF,6个月EF,2,64
+EF and GLS,O4,对照组,3,EF,6个月EF,2,62
+EF and GLS,O5,对照组,4,EF,6个月EF,2,68
+EF and GLS,O6,对照组,5,EF,6个月EF,2,71
+EF and GLS,O7,对照组,6,EF,6个月EF,2,66
+EF and GLS,O8,对照组,7,EF,6个月EF,2,73
+EF and GLS,O9,对照组,8,EF,6个月EF,2,62
+EF and GLS,O10,对照组,9,EF,6个月EF,2,63
+EF and GLS,O11,对照组,10,EF,6个月EF,2,65
+EF and GLS,O12,对照组,11,EF,6个月EF,2,65
+EF and GLS,O13,对照组,12,EF,6个月EF,2,63
+EF and GLS,O14,对照组,13,EF,6个月EF,2,65
+EF and GLS,O15,对照组,14,EF,6个月EF,2,65
+EF and GLS,O16,对照组,15,EF,6个月EF,2,65
+EF and GLS,O17,对照组,16,EF,6个月EF,2,68
+EF and GLS,O18,对照组,17,EF,6个月EF,2,66
+EF and GLS,O19,对照组,18,EF,6个月EF,2,65
+EF and GLS,O20,对照组,19,EF,6个月EF,2,61
+EF and GLS,O21,对照组,20,EF,6个月EF,2,64
+EF and GLS,O22,对照组,21,EF,6个月EF,2,64
+EF and GLS,O23,对照组,22,EF,6个月EF,2,68
+EF and GLS,O24,对照组,23,EF,6个月EF,2,72
+EF and GLS,O25,对照组,24,EF,6个月EF,2,65
+EF and GLS,O26,对照组,25,EF,6个月EF,2,61
+EF and GLS,P2,对照组,1,GLS,入组时GLS,0,23.6
+EF and GLS,P3,对照组,2,GLS,入组时GLS,0,22.3
+EF and GLS,P4,对照组,3,GLS,入组时GLS,0,22.7
+EF and GLS,P5,对照组,4,GLS,入组时GLS,0,22
+EF and GLS,P6,对照组,5,GLS,入组时GLS,0,22.5
+EF and GLS,P7,对照组,6,GLS,入组时GLS,0,22
+EF and GLS,P8,对照组,7,GLS,入组时GLS,0,20.9
+EF and GLS,P9,对照组,8,GLS,入组时GLS,0,17.4
+EF and GLS,P10,对照组,9,GLS,入组时GLS,0,20.29
+EF and GLS,P11,对照组,10,GLS,入组时GLS,0,21.59
+EF and GLS,P12,对照组,11,GLS,入组时GLS,0,21.09
+EF and GLS,P13,对照组,12,GLS,入组时GLS,0,21.69
+EF and GLS,P14,对照组,13,GLS,入组时GLS,0,21.29
+EF and GLS,P15,对照组,14,GLS,入组时GLS,0,21.39
+EF and GLS,P16,对照组,15,GLS,入组时GLS,0,22.7
+EF and GLS,P17,对照组,16,GLS,入组时GLS,0,21.19
+EF and GLS,P18,对照组,17,GLS,入组时GLS,0,22.39
+EF and GLS,P19,对照组,18,GLS,入组时GLS,0,23.39
+EF and GLS,P20,对照组,19,GLS,入组时GLS,0,20.29
+EF and GLS,P21,对照组,20,GLS,入组时GLS,0,24.09
+EF and GLS,P22,对照组,21,GLS,入组时GLS,0,23.19
+EF and GLS,P23,对照组,22,GLS,入组时GLS,0,21.69
+EF and GLS,P24,对照组,23,GLS,入组时GLS,0,21.19
+EF and GLS,P25,对照组,24,GLS,入组时GLS,0,20.79
+EF and GLS,P26,对照组,25,GLS,入组时GLS,0,22.39
+EF and GLS,Q2,对照组,1,GLS,3个月GLS,1,18.8
+EF and GLS,Q3,对照组,2,GLS,3个月GLS,1,22.1
+EF and GLS,Q4,对照组,3,GLS,3个月GLS,1,22.2
+EF and GLS,Q5,对照组,4,GLS,3个月GLS,1,22.8
+EF and GLS,Q6,对照组,5,GLS,3个月GLS,1,21.9
+EF and GLS,Q7,对照组,6,GLS,3个月GLS,1,20.3
+EF and GLS,Q8,对照组,7,GLS,3个月GLS,1,20.6
+EF and GLS,Q9,对照组,8,GLS,3个月GLS,1,15.9
+EF and GLS,Q10,对照组,9,GLS,3个月GLS,1,21.42
+EF and GLS,Q11,对照组,10,GLS,3个月GLS,1,19.32
+EF and GLS,Q12,对照组,11,GLS,3个月GLS,1,18.72
+EF and GLS,Q13,对照组,12,GLS,3个月GLS,1,17.32
+EF and GLS,Q14,对照组,13,GLS,3个月GLS,1,20.02
+EF and GLS,Q15,对照组,14,GLS,3个月GLS,1,18.82
+EF and GLS,Q16,对照组,15,GLS,3个月GLS,1,21.5
+EF and GLS,Q17,对照组,16,GLS,3个月GLS,1,20.22
+EF and GLS,Q18,对照组,17,GLS,3个月GLS,1,24.42
+EF and GLS,Q19,对照组,18,GLS,3个月GLS,1,23.92
+EF and GLS,Q20,对照组,19,GLS,3个月GLS,1,21.22
+EF and GLS,Q21,对照组,20,GLS,3个月GLS,1,20.32
+EF and GLS,Q22,对照组,21,GLS,3个月GLS,1,23.22
+EF and GLS,Q23,对照组,22,GLS,3个月GLS,1,18.62
+EF and GLS,Q24,对照组,23,GLS,3个月GLS,1,22.22
+EF and GLS,Q25,对照组,24,GLS,3个月GLS,1,19.52
+EF and GLS,Q26,对照组,25,GLS,3个月GLS,1,20.12
+EF and GLS,R2,对照组,1,GLS,6个月GLS,2,18.6
+EF and GLS,R3,对照组,2,GLS,6个月GLS,2,20.6
+EF and GLS,R4,对照组,3,GLS,6个月GLS,2,21.4
+EF and GLS,R5,对照组,4,GLS,6个月GLS,2,19.8
+EF and GLS,R6,对照组,5,GLS,6个月GLS,2,17.4
+EF and GLS,R7,对照组,6,GLS,6个月GLS,2,18.8
+EF and GLS,R8,对照组,7,GLS,6个月GLS,2,20.5
+EF and GLS,R9,对照组,8,GLS,6个月GLS,2,15.3
+EF and GLS,R10,对照组,9,GLS,6个月GLS,2,21.21
+EF and GLS,R11,对照组,10,GLS,6个月GLS,2,17.41
+EF and GLS,R12,对照组,11,GLS,6个月GLS,2,18.81
+EF and GLS,R13,对照组,12,GLS,6个月GLS,2,17.31
+EF and GLS,R14,对照组,13,GLS,6个月GLS,2,20.01
+EF and GLS,R15,对照组,14,GLS,6个月GLS,2,20.11
+EF and GLS,R16,对照组,15,GLS,6个月GLS,2,17.1
+EF and GLS,R17,对照组,16,GLS,6个月GLS,2,20.61
+EF and GLS,R18,对照组,17,GLS,6个月GLS,2,17.61
+EF and GLS,R19,对照组,18,GLS,6个月GLS,2,18.91
+EF and GLS,R20,对照组,19,GLS,6个月GLS,2,19.81
+EF and GLS,R21,对照组,20,GLS,6个月GLS,2,18.81
+EF and GLS,R22,对照组,21,GLS,6个月GLS,2,21.01
+EF and GLS,R23,对照组,22,GLS,6个月GLS,2,21.51
+EF and GLS,R24,对照组,23,GLS,6个月GLS,2,18.81
+EF and GLS,R25,对照组,24,GLS,6个月GLS,2,16.81
+EF and GLS,R26,对照组,25,GLS,6个月GLS,2,18.31
+Myocardial enzym,C2,试验组,1,CK-MB,,0,3
+Myocardial enzym,C3,试验组,2,CK-MB,,0,3
+Myocardial enzym,C4,试验组,3,CK-MB,,0,2
+Myocardial enzym,C5,试验组,4,CK-MB,,0,10
+Myocardial enzym,C6,试验组,5,CK-MB,,0,12
+Myocardial enzym,C7,试验组,6,CK-MB,,0,7
+Myocardial enzym,C8,试验组,7,CK-MB,,0,13
+Myocardial enzym,C9,试验组,8,CK-MB,,0,9
+Myocardial enzym,C10,试验组,9,CK-MB,,0,11
+Myocardial enzym,C11,试验组,10,CK-MB,,0,20
+Myocardial enzym,C12,试验组,11,CK-MB,,0,7
+Myocardial enzym,C13,试验组,12,CK-MB,,0,8
+Myocardial enzym,C14,试验组,13,CK-MB,,0,15
+Myocardial enzym,C15,试验组,14,CK-MB,,0,10
+Myocardial enzym,C16,试验组,15,CK-MB,,0,8
+Myocardial enzym,C17,试验组,16,CK-MB,,0,12
+Myocardial enzym,C18,试验组,17,CK-MB,,0,7
+Myocardial enzym,C19,试验组,18,CK-MB,,0,11
+Myocardial enzym,C20,试验组,19,CK-MB,,0,11
+Myocardial enzym,C21,试验组,20,CK-MB,,0,13
+Myocardial enzym,C22,试验组,21,CK-MB,,0,13
+Myocardial enzym,C23,试验组,22,CK-MB,,0,7
+Myocardial enzym,C24,试验组,23,CK-MB,,0,6
+Myocardial enzym,C25,试验组,24,CK-MB,,0,9
+Myocardial enzym,C26,试验组,25,CK-MB,,0,7
+Myocardial enzym,D2,试验组,1,CK-MB,,1,5
+Myocardial enzym,D3,试验组,2,CK-MB,,1,4
+Myocardial enzym,D4,试验组,3,CK-MB,,1,2
+Myocardial enzym,D5,试验组,4,CK-MB,,1,11
+Myocardial enzym,D6,试验组,5,CK-MB,,1,10
+Myocardial enzym,D7,试验组,6,CK-MB,,1,5
+Myocardial enzym,D8,试验组,7,CK-MB,,1,13
+Myocardial enzym,D9,试验组,8,CK-MB,,1,9
+Myocardial enzym,D10,试验组,9,CK-MB,,1,10
+Myocardial enzym,D11,试验组,10,CK-MB,,1,17
+Myocardial enzym,D12,试验组,11,CK-MB,,1,6
+Myocardial enzym,D13,试验组,12,CK-MB,,1,10
+Myocardial enzym,D14,试验组,13,CK-MB,,1,13
+Myocardial enzym,D15,试验组,14,CK-MB,,1,11
+Myocardial enzym,D16,试验组,15,CK-MB,,1,7
+Myocardial enzym,D17,试验组,16,CK-MB,,1,14
+Myocardial enzym,D18,试验组,17,CK-MB,,1,13
+Myocardial enzym,D19,试验组,18,CK-MB,,1,7
+Myocardial enzym,D20,试验组,19,CK-MB,,1,9
+Myocardial enzym,D21,试验组,20,CK-MB,,1,5
+Myocardial enzym,D22,试验组,21,CK-MB,,1,10
+Myocardial enzym,D23,试验组,22,CK-MB,,1,11
+Myocardial enzym,D24,试验组,23,CK-MB,,1,12
+Myocardial enzym,D25,试验组,24,CK-MB,,1,4
+Myocardial enzym,D26,试验组,25,CK-MB,,1,10
+Myocardial enzym,E2,试验组,1,CK-MB,,2,5
+Myocardial enzym,E3,试验组,2,CK-MB,,2,5
+Myocardial enzym,E4,试验组,3,CK-MB,,2,7
+Myocardial enzym,E5,试验组,4,CK-MB,,2,9
+Myocardial enzym,E6,试验组,5,CK-MB,,2,14
+Myocardial enzym,E7,试验组,6,CK-MB,,2,9
+Myocardial enzym,E8,试验组,7,CK-MB,,2,14
+Myocardial enzym,E9,试验组,8,CK-MB,,2,10
+Myocardial enzym,E10,试验组,9,CK-MB,,2,8
+Myocardial enzym,E11,试验组,10,CK-MB,,2,11
+Myocardial enzym,E12,试验组,11,CK-MB,,2,8
+Myocardial enzym,E13,试验组,12,CK-MB,,2,9
+Myocardial enzym,E14,试验组,13,CK-MB,,2,13
+Myocardial enzym,E15,试验组,14,CK-MB,,2,10
+Myocardial enzym,E16,试验组,15,CK-MB,,2,6
+Myocardial enzym,E17,试验组,16,CK-MB,,2,11
+Myocardial enzym,E18,试验组,17,CK-MB,,2,10
+Myocardial enzym,E19,试验组,18,CK-MB,,2,9
+Myocardial enzym,E20,试验组,19,CK-MB,,2,7
+Myocardial enzym,E21,试验组,20,CK-MB,,2,10
+Myocardial enzym,E22,试验组,21,CK-MB,,2,10
+Myocardial enzym,E23,试验组,22,CK-MB,,2,11
+Myocardial enzym,E24,试验组,23,CK-MB,,2,9
+Myocardial enzym,E25,试验组,24,CK-MB,,2,10
+Myocardial enzym,E26,试验组,25,CK-MB,,2,7
+Myocardial enzym,G2,试验组,1,LDH,,0,136
+Myocardial enzym,G3,试验组,2,LDH,,0,276
+Myocardial enzym,G4,试验组,3,LDH,,0,185
+Myocardial enzym,G5,试验组,4,LDH,,0,190
+Myocardial enzym,G6,试验组,5,LDH,,0,191
+Myocardial enzym,G7,试验组,6,LDH,,0,160
+Myocardial enzym,G8,试验组,7,LDH,,0,135
+Myocardial enzym,G9,试验组,8,LDH,,0,92
+Myocardial enzym,G10,试验组,9,LDH,,0,171
+Myocardial enzym,G11,试验组,10,LDH,,0,194
+Myocardial enzym,G12,试验组,11,LDH,,0,157
+Myocardial enzym,G13,试验组,12,LDH,,0,194
+Myocardial enzym,G14,试验组,13,LDH,,0,160
+Myocardial enzym,G15,试验组,14,LDH,,0,139
+Myocardial enzym,G16,试验组,15,LDH,,0,210
+Myocardial enzym,G17,试验组,16,LDH,,0,182
+Myocardial enzym,G18,试验组,17,LDH,,0,171
+Myocardial enzym,G19,试验组,18,LDH,,0,205
+Myocardial enzym,G20,试验组,19,LDH,,0,120
+Myocardial enzym,G21,试验组,20,LDH,,0,162
+Myocardial enzym,G22,试验组,21,LDH,,0,163
+Myocardial enzym,G23,试验组,22,LDH,,0,89
+Myocardial enzym,G24,试验组,23,LDH,,0,200
+Myocardial enzym,G25,试验组,24,LDH,,0,248
+Myocardial enzym,G26,试验组,25,LDH,,0,155
+Myocardial enzym,H2,试验组,1,LDH,,1,138
+Myocardial enzym,H3,试验组,2,LDH,,1,242
+Myocardial enzym,H4,试验组,3,LDH,,1,180
+Myocardial enzym,H5,试验组,4,LDH,,1,178
+Myocardial enzym,H6,试验组,5,LDH,,1,189
+Myocardial enzym,H7,试验组,6,LDH,,1,170
+Myocardial enzym,H8,试验组,7,LDH,,1,140
+Myocardial enzym,H9,试验组,8,LDH,,1,90
+Myocardial enzym,H10,试验组,9,LDH,,1,172
+Myocardial enzym,H11,试验组,10,LDH,,1,190
+Myocardial enzym,H12,试验组,11,LDH,,1,158
+Myocardial enzym,H13,试验组,12,LDH,,1,189
+Myocardial enzym,H14,试验组,13,LDH,,1,157
+Myocardial enzym,H15,试验组,14,LDH,,1,141
+Myocardial enzym,H16,试验组,15,LDH,,1,239
+Myocardial enzym,H17,试验组,16,LDH,,1,236
+Myocardial enzym,H18,试验组,17,LDH,,1,234
+Myocardial enzym,H19,试验组,18,LDH,,1,155
+Myocardial enzym,H20,试验组,19,LDH,,1,195
+Myocardial enzym,H21,试验组,20,LDH,,1,191
+Myocardial enzym,H22,试验组,21,LDH,,1,212
+Myocardial enzym,H23,试验组,22,LDH,,1,183
+Myocardial enzym,H24,试验组,23,LDH,,1,101
+Myocardial enzym,H25,试验组,24,LDH,,1,145
+Myocardial enzym,H26,试验组,25,LDH,,1,183
+Myocardial enzym,I2,试验组,1,LDH,,2,139
+Myocardial enzym,I3,试验组,2,LDH,,2,253
+Myocardial enzym,I4,试验组,3,LDH,,2,189
+Myocardial enzym,I5,试验组,4,LDH,,2,181
+Myocardial enzym,I6,试验组,5,LDH,,2,193
+Myocardial enzym,I7,试验组,6,LDH,,2,178
+Myocardial enzym,I8,试验组,7,LDH,,2,138
+Myocardial enzym,I9,试验组,8,LDH,,2,113
+Myocardial enzym,I10,试验组,9,LDH,,2,165
+Myocardial enzym,I11,试验组,10,LDH,,2,184
+Myocardial enzym,I12,试验组,11,LDH,,2,133
+Myocardial enzym,I13,试验组,12,LDH,,2,194
+Myocardial enzym,I14,试验组,13,LDH,,2,172
+Myocardial enzym,I15,试验组,14,LDH,,2,143
+Myocardial enzym,I16,试验组,15,LDH,,2,182
+Myocardial enzym,I17,试验组,16,LDH,,2,166
+Myocardial enzym,I18,试验组,17,LDH,,2,169
+Myocardial enzym,I19,试验组,18,LDH,,2,157
+Myocardial enzym,I20,试验组,19,LDH,,2,177
+Myocardial enzym,I21,试验组,20,LDH,,2,152
+Myocardial enzym,I22,试验组,21,LDH,,2,181
+Myocardial enzym,I23,试验组,22,LDH,,2,189
+Myocardial enzym,I24,试验组,23,LDH,,2,180
+Myocardial enzym,I25,试验组,24,LDH,,2,170
+Myocardial enzym,I26,试验组,25,LDH,,2,140
+Myocardial enzym,M2,对照组,1,CK-MB,,0,14
+Myocardial enzym,M3,对照组,2,CK-MB,,0,14
+Myocardial enzym,M4,对照组,3,CK-MB,,0,10
+Myocardial enzym,M5,对照组,4,CK-MB,,0,8
+Myocardial enzym,M6,对照组,5,CK-MB,,0,11
+Myocardial enzym,M7,对照组,6,CK-MB,,0,7
+Myocardial enzym,M8,对照组,7,CK-MB,,0,9
+Myocardial enzym,M9,对照组,8,CK-MB,,0,7
+Myocardial enzym,M10,对照组,9,CK-MB,,0,10
+Myocardial enzym,M11,对照组,10,CK-MB,,0,13
+Myocardial enzym,M12,对照组,11,CK-MB,,0,12
+Myocardial enzym,M13,对照组,12,CK-MB,,0,13
+Myocardial enzym,M14,对照组,13,CK-MB,,0,6
+Myocardial enzym,M15,对照组,14,CK-MB,,0,10
+Myocardial enzym,M16,对照组,15,CK-MB,,0,6
+Myocardial enzym,M17,对照组,16,CK-MB,,0,11
+Myocardial enzym,M18,对照组,17,CK-MB,,0,10
+Myocardial enzym,M19,对照组,18,CK-MB,,0,14
+Myocardial enzym,M20,对照组,19,CK-MB,,0,13
+Myocardial enzym,M21,对照组,20,CK-MB,,0,12
+Myocardial enzym,M22,对照组,21,CK-MB,,0,7
+Myocardial enzym,M23,对照组,22,CK-MB,,0,8
+Myocardial enzym,M24,对照组,23,CK-MB,,0,2
+Myocardial enzym,M25,对照组,24,CK-MB,,0,8
+Myocardial enzym,M26,对照组,25,CK-MB,,0,4
+Myocardial enzym,N2,对照组,1,CK-MB,,1,6
+Myocardial enzym,N3,对照组,2,CK-MB,,1,8
+Myocardial enzym,N4,对照组,3,CK-MB,,1,11
+Myocardial enzym,N5,对照组,4,CK-MB,,1,10
+Myocardial enzym,N6,对照组,5,CK-MB,,1,8
+Myocardial enzym,N7,对照组,6,CK-MB,,1,11
+Myocardial enzym,N8,对照组,7,CK-MB,,1,14
+Myocardial enzym,N9,对照组,8,CK-MB,,1,7
+Myocardial enzym,N10,对照组,9,CK-MB,,1,5
+Myocardial enzym,N11,对照组,10,CK-MB,,1,5
+Myocardial enzym,N12,对照组,11,CK-MB,,1,6
+Myocardial enzym,N13,对照组,12,CK-MB,,1,7
+Myocardial enzym,N14,对照组,13,CK-MB,,1,11
+Myocardial enzym,N15,对照组,14,CK-MB,,1,2
+Myocardial enzym,N16,对照组,15,CK-MB,,1,10
+Myocardial enzym,N17,对照组,16,CK-MB,,1,6
+Myocardial enzym,N18,对照组,17,CK-MB,,1,12
+Myocardial enzym,N19,对照组,18,CK-MB,,1,6
+Myocardial enzym,N20,对照组,19,CK-MB,,1,9
+Myocardial enzym,N21,对照组,20,CK-MB,,1,6
+Myocardial enzym,N22,对照组,21,CK-MB,,1,7
+Myocardial enzym,N23,对照组,22,CK-MB,,1,8
+Myocardial enzym,N24,对照组,23,CK-MB,,1,8
+Myocardial enzym,N25,对照组,24,CK-MB,,1,7
+Myocardial enzym,N26,对照组,25,CK-MB,,1,13
+Myocardial enzym,O2,对照组,1,CK-MB,,2,6
+Myocardial enzym,O3,对照组,2,CK-MB,,2,8
+Myocardial enzym,O4,对照组,3,CK-MB,,2,9
+Myocardial enzym,O5,对照组,4,CK-MB,,2,10
+Myocardial enzym,O6,对照组,5,CK-MB,,2,6
+Myocardial enzym,O7,对照组,6,CK-MB,,2,7
+Myocardial enzym,O8,对照组,7,CK-MB,,2,15
+Myocardial enzym,O9,对照组,8,CK-MB,,2,7
+Myocardial enzym,O10,对照组,9,CK-MB,,2,13
+Myocardial enzym,O11,对照组,10,CK-MB,,2,10
+Myocardial enzym,O12,对照组,11,CK-MB,,2,7
+Myocardial enzym,O13,对照组,12,CK-MB,,2,8
+Myocardial enzym,O14,对照组,13,CK-MB,,2,8
+Myocardial enzym,O15,对照组,14,CK-MB,,2,9
+Myocardial enzym,O16,对照组,15,CK-MB,,2,11
+Myocardial enzym,O17,对照组,16,CK-MB,,2,5
+Myocardial enzym,O18,对照组,17,CK-MB,,2,13
+Myocardial enzym,O19,对照组,18,CK-MB,,2,10
+Myocardial enzym,O20,对照组,19,CK-MB,,2,7
+Myocardial enzym,O21,对照组,20,CK-MB,,2,8
+Myocardial enzym,O22,对照组,21,CK-MB,,2,9
+Myocardial enzym,O23,对照组,22,CK-MB,,2,9
+Myocardial enzym,O24,对照组,23,CK-MB,,2,11
+Myocardial enzym,O25,对照组,24,CK-MB,,2,11
+Myocardial enzym,O26,对照组,25,CK-MB,,2,7
+Myocardial enzym,Q2,对照组,1,LDH,,0,171
+Myocardial enzym,Q3,对照组,2,LDH,,0,147
+Myocardial enzym,Q4,对照组,3,LDH,,0,174
+Myocardial enzym,Q5,对照组,4,LDH,,0,150
+Myocardial enzym,Q6,对照组,5,LDH,,0,159
+Myocardial enzym,Q7,对照组,6,LDH,,0,212
+Myocardial enzym,Q8,对照组,7,LDH,,0,136
+Myocardial enzym,Q9,对照组,8,LDH,,0,144
+Myocardial enzym,Q10,对照组,9,LDH,,0,159
+Myocardial enzym,Q11,对照组,10,LDH,,0,158
+Myocardial enzym,Q12,对照组,11,LDH,,0,206
+Myocardial enzym,Q13,对照组,12,LDH,,0,224
+Myocardial enzym,Q14,对照组,13,LDH,,0,132
+Myocardial enzym,Q15,对照组,14,LDH,,0,142
+Myocardial enzym,Q16,对照组,15,LDH,,0,178
+Myocardial enzym,Q17,对照组,16,LDH,,0,150
+Myocardial enzym,Q18,对照组,17,LDH,,0,223
+Myocardial enzym,Q19,对照组,18,LDH,,0,212
+Myocardial enzym,Q20,对照组,19,LDH,,0,179
+Myocardial enzym,Q21,对照组,20,LDH,,0,179
+Myocardial enzym,Q22,对照组,21,LDH,,0,151
+Myocardial enzym,Q23,对照组,22,LDH,,0,185
+Myocardial enzym,Q24,对照组,23,LDH,,0,196
+Myocardial enzym,Q25,对照组,24,LDH,,0,166
+Myocardial enzym,Q26,对照组,25,LDH,,0,221
+Myocardial enzym,R2,对照组,1,LDH,,1,176
+Myocardial enzym,R3,对照组,2,LDH,,1,223
+Myocardial enzym,R4,对照组,3,LDH,,1,207
+Myocardial enzym,R5,对照组,4,LDH,,1,182
+Myocardial enzym,R6,对照组,5,LDH,,1,171
+Myocardial enzym,R7,对照组,6,LDH,,1,126
+Myocardial enzym,R8,对照组,7,LDH,,1,220
+Myocardial enzym,R9,对照组,8,LDH,,1,172
+Myocardial enzym,R10,对照组,9,LDH,,1,126
+Myocardial enzym,R11,对照组,10,LDH,,1,180
+Myocardial enzym,R12,对照组,11,LDH,,1,171
+Myocardial enzym,R13,对照组,12,LDH,,1,153
+Myocardial enzym,R14,对照组,13,LDH,,1,182
+Myocardial enzym,R15,对照组,14,LDH,,1,149
+Myocardial enzym,R16,对照组,15,LDH,,1,131
+Myocardial enzym,R17,对照组,16,LDH,,1,120
+Myocardial enzym,R18,对照组,17,LDH,,1,159
+Myocardial enzym,R19,对照组,18,LDH,,1,151
+Myocardial enzym,R20,对照组,19,LDH,,1,181
+Myocardial enzym,R21,对照组,20,LDH,,1,127
+Myocardial enzym,R22,对照组,21,LDH,,1,163
+Myocardial enzym,R23,对照组,22,LDH,,1,127
+Myocardial enzym,R24,对照组,23,LDH,,1,218
+Myocardial enzym,R25,对照组,24,LDH,,1,165
+Myocardial enzym,R26,对照组,25,LDH,,1,202
+Myocardial enzym,S2,对照组,1,LDH,,2,175
+Myocardial enzym,S3,对照组,2,LDH,,2,160
+Myocardial enzym,S4,对照组,3,LDH,,2,141
+Myocardial enzym,S5,对照组,4,LDH,,2,172
+Myocardial enzym,S6,对照组,5,LDH,,2,168
+Myocardial enzym,S7,对照组,6,LDH,,2,178
+Myocardial enzym,S8,对照组,7,LDH,,2,199
+Myocardial enzym,S9,对照组,8,LDH,,2,188
+Myocardial enzym,S10,对照组,9,LDH,,2,207
+Myocardial enzym,S11,对照组,10,LDH,,2,155
+Myocardial enzym,S12,对照组,11,LDH,,2,151
+Myocardial enzym,S13,对照组,12,LDH,,2,171
+Myocardial enzym,S14,对照组,13,LDH,,2,209
+Myocardial enzym,S15,对照组,14,LDH,,2,207
+Myocardial enzym,S16,对照组,15,LDH,,2,170
+Myocardial enzym,S17,对照组,16,LDH,,2,158
+Myocardial enzym,S18,对照组,17,LDH,,2,135
+Myocardial enzym,S19,对照组,18,LDH,,2,191
+Myocardial enzym,S20,对照组,19,LDH,,2,174
+Myocardial enzym,S21,对照组,20,LDH,,2,143
+Myocardial enzym,S22,对照组,21,LDH,,2,165
+Myocardial enzym,S23,对照组,22,LDH,,2,127
+Myocardial enzym,S24,对照组,23,LDH,,2,184
+Myocardial enzym,S25,对照组,24,LDH,,2,169
+Myocardial enzym,S26,对照组,25,LDH,,2,215
+Myocardial enzym,C33,试验组,1,BNP,化疗前,0,24.27
+Myocardial enzym,C34,试验组,2,BNP,化疗前,0,19.84
+Myocardial enzym,C35,试验组,3,BNP,化疗前,0,5.93
+Myocardial enzym,C36,试验组,4,BNP,化疗前,0,18.65
+Myocardial enzym,C37,试验组,5,BNP,化疗前,0,17.64
+Myocardial enzym,C38,试验组,6,BNP,化疗前,0,19.51
+Myocardial enzym,C39,试验组,7,BNP,化疗前,0,1.28
+Myocardial enzym,C40,试验组,8,BNP,化疗前,0,9.06
+Myocardial enzym,C41,试验组,9,BNP,化疗前,0,2.33
+Myocardial enzym,C42,试验组,10,BNP,化疗前,0,8.87
+Myocardial enzym,C43,试验组,11,BNP,化疗前,0,19.56
+Myocardial enzym,C44,试验组,12,BNP,化疗前,0,29.24
+Myocardial enzym,C45,试验组,13,BNP,化疗前,0,0.83
+Myocardial enzym,C46,试验组,14,BNP,化疗前,0,29.88
+Myocardial enzym,C47,试验组,15,BNP,化疗前,0,9.22
+Myocardial enzym,C48,试验组,16,BNP,化疗前,0,6.66
+Myocardial enzym,C49,试验组,17,BNP,化疗前,0,14.14
+Myocardial enzym,C50,试验组,18,BNP,化疗前,0,25.61
+Myocardial enzym,C51,试验组,19,BNP,化疗前,0,28.51
+Myocardial enzym,C52,试验组,20,BNP,化疗前,0,13.07
+Myocardial enzym,C53,试验组,21,BNP,化疗前,0,20.06
+Myocardial enzym,C54,试验组,22,BNP,化疗前,0,23.94
+Myocardial enzym,C55,试验组,23,BNP,化疗前,0,16.31
+Myocardial enzym,C56,试验组,24,BNP,化疗前,0,13.23
+Myocardial enzym,C57,试验组,25,BNP,化疗前,0,1.86
+Myocardial enzym,D33,试验组,1,BNP,3个月,1,53.93
+Myocardial enzym,D34,试验组,2,BNP,3个月,1,12.54
+Myocardial enzym,D35,试验组,3,BNP,3个月,1,3.33
+Myocardial enzym,D36,试验组,4,BNP,3个月,1,22.62
+Myocardial enzym,D37,试验组,5,BNP,3个月,1,43.56
+Myocardial enzym,D38,试验组,6,BNP,3个月,1,54.38
+Myocardial enzym,D39,试验组,7,BNP,3个月,1,47.5
+Myocardial enzym,D40,试验组,8,BNP,3个月,1,4.19
+Myocardial enzym,D41,试验组,9,BNP,3个月,1,11.7
+Myocardial enzym,D42,试验组,10,BNP,3个月,1,46.27
+Myocardial enzym,D43,试验组,11,BNP,3个月,1,39.73
+Myocardial enzym,D44,试验组,12,BNP,3个月,1,35.86
+Myocardial enzym,D45,试验组,13,BNP,3个月,1,5.93
+Myocardial enzym,D46,试验组,14,BNP,3个月,1,31.96
+Myocardial enzym,D47,试验组,15,BNP,3个月,1,25.8
+Myocardial enzym,D48,试验组,16,BNP,3个月,1,52.6
+Myocardial enzym,D49,试验组,17,BNP,3个月,1,20.15
+Myocardial enzym,D50,试验组,18,BNP,3个月,1,37.81
+Myocardial enzym,D51,试验组,19,BNP,3个月,1,61.92
+Myocardial enzym,D52,试验组,20,BNP,3个月,1,57.29
+Myocardial enzym,D53,试验组,21,BNP,3个月,1,36.62
+Myocardial enzym,D54,试验组,22,BNP,3个月,1,18.84
+Myocardial enzym,D55,试验组,23,BNP,3个月,1,25.33
+Myocardial enzym,D56,试验组,24,BNP,3个月,1,42.6
+Myocardial enzym,D57,试验组,25,BNP,3个月,1,6.26
+Myocardial enzym,E33,试验组,1,BNP,6个月,2,15.86
+Myocardial enzym,E34,试验组,2,BNP,6个月,2,19.67
+Myocardial enzym,E35,试验组,3,BNP,6个月,2,14.18
+Myocardial enzym,E36,试验组,4,BNP,6个月,2,16.85
+Myocardial enzym,E37,试验组,5,BNP,6个月,2,10.95
+Myocardial enzym,E38,试验组,6,BNP,6个月,2,23.01
+Myocardial enzym,E39,试验组,7,BNP,6个月,2,30.53
+Myocardial enzym,E40,试验组,8,BNP,6个月,2,11.6
+Myocardial enzym,E41,试验组,9,BNP,6个月,2,21.3
+Myocardial enzym,E42,试验组,10,BNP,6个月,2,19.19
+Myocardial enzym,E43,试验组,11,BNP,6个月,2,35.1
+Myocardial enzym,E44,试验组,12,BNP,6个月,2,21.2
+Myocardial enzym,E45,试验组,13,BNP,6个月,2,21.22
+Myocardial enzym,E46,试验组,14,BNP,6个月,2,19.05
+Myocardial enzym,E47,试验组,15,BNP,6个月,2,26.36
+Myocardial enzym,E48,试验组,16,BNP,6个月,2,18.6
+Myocardial enzym,E49,试验组,17,BNP,6个月,2,25.18
+Myocardial enzym,E50,试验组,18,BNP,6个月,2,16.71
+Myocardial enzym,E51,试验组,19,BNP,6个月,2,13.97
+Myocardial enzym,E52,试验组,20,BNP,6个月,2,34.6
+Myocardial enzym,E53,试验组,21,BNP,6个月,2,26.92
+Myocardial enzym,E54,试验组,22,BNP,6个月,2,18.92
+Myocardial enzym,E55,试验组,23,BNP,6个月,2,18.78
+Myocardial enzym,E56,试验组,24,BNP,6个月,2,21.08
+Myocardial enzym,E57,试验组,25,BNP,6个月,2,15.94
+Myocardial enzym,I33,对照组,1,BNP,化疗前,0,6.06
+Myocardial enzym,I34,对照组,2,BNP,化疗前,0,7.96
+Myocardial enzym,I35,对照组,3,BNP,化疗前,0,2.14
+Myocardial enzym,I36,对照组,4,BNP,化疗前,0,13.18
+Myocardial enzym,I37,对照组,5,BNP,化疗前,0,21.27
+Myocardial enzym,I38,对照组,6,BNP,化疗前,0,15.72
+Myocardial enzym,I39,对照组,7,BNP,化疗前,0,14.54
+Myocardial enzym,I40,对照组,8,BNP,化疗前,0,2.28
+Myocardial enzym,I41,对照组,9,BNP,化疗前,0,12.18
+Myocardial enzym,I42,对照组,10,BNP,化疗前,0,12.8
+Myocardial enzym,I43,对照组,11,BNP,化疗前,0,11.8
+Myocardial enzym,I44,对照组,12,BNP,化疗前,0,15.87
+Myocardial enzym,I45,对照组,13,BNP,化疗前,0,21.48
+Myocardial enzym,I46,对照组,14,BNP,化疗前,0,24.39
+Myocardial enzym,I47,对照组,15,BNP,化疗前,0,0.44
+Myocardial enzym,I48,对照组,16,BNP,化疗前,0,21.38
+Myocardial enzym,I49,对照组,17,BNP,化疗前,0,10.45
+Myocardial enzym,I50,对照组,18,BNP,化疗前,0,18.12
+Myocardial enzym,I51,对照组,19,BNP,化疗前,0,31.34
+Myocardial enzym,I52,对照组,20,BNP,化疗前,0,27.68
+Myocardial enzym,I53,对照组,21,BNP,化疗前,0,15.82
+Myocardial enzym,I54,对照组,22,BNP,化疗前,0,3.2
+Myocardial enzym,I55,对照组,23,BNP,化疗前,0,22.77
+Myocardial enzym,I56,对照组,24,BNP,化疗前,0,17.84
+Myocardial enzym,I57,对照组,25,BNP,化疗前,0,4.2
+Myocardial enzym,J33,对照组,1,BNP,3个月,1,45.88
+Myocardial enzym,J34,对照组,2,BNP,3个月,1,54.17
+Myocardial enzym,J35,对照组,3,BNP,3个月,1,56.88
+Myocardial enzym,J36,对照组,4,BNP,3个月,1,60.89
+Myocardial enzym,J37,对照组,5,BNP,3个月,1,53.08
+Myocardial enzym,J38,对照组,6,BNP,3个月,1,50.63
+Myocardial enzym,J39,对照组,7,BNP,3个月,1,92.99
+Myocardial enzym,J40,对照组,8,BNP,3个月,1,71.73
+Myocardial enzym,J41,对照组,9,BNP,3个月,1,32.35
+Myocardial enzym,J42,对照组,10,BNP,3个月,1,74.56
+Myocardial enzym,J43,对照组,11,BNP,3个月,1,58.86
+Myocardial enzym,J44,对照组,12,BNP,3个月,1,57.68
+Myocardial enzym,J45,对照组,13,BNP,3个月,1,59.08
+Myocardial enzym,J46,对照组,14,BNP,3个月,1,100.78
+Myocardial enzym,J47,对照组,15,BNP,3个月,1,94.67
+Myocardial enzym,J48,对照组,16,BNP,3个月,1,26.03
+Myocardial enzym,J49,对照组,17,BNP,3个月,1,45.83
+Myocardial enzym,J50,对照组,18,BNP,3个月,1,52.14
+Myocardial enzym,J51,对照组,19,BNP,3个月,1,57.19
+Myocardial enzym,J52,对照组,20,BNP,3个月,1,31.64
+Myocardial enzym,J53,对照组,21,BNP,3个月,1,62.83
+Myocardial enzym,J54,对照组,22,BNP,3个月,1,54.22
+Myocardial enzym,J55,对照组,23,BNP,3个月,1,33.33
+Myocardial enzym,J56,对照组,24,BNP,3个月,1,52.74
+Myocardial enzym,J57,对照组,25,BNP,3个月,1,6.6
+Myocardial enzym,K33,对照组,1,BNP,6个月,2,37.79
+Myocardial enzym,K34,对照组,2,BNP,6个月,2,43.68
+Myocardial enzym,K35,对照组,3,BNP,6个月,2,43.66
+Myocardial enzym,K36,对照组,4,BNP,6个月,2,29.12
+Myocardial enzym,K37,对照组,5,BNP,6个月,2,54.89
+Myocardial enzym,K38,对照组,6,BNP,6个月,2,41.83
+Myocardial enzym,K39,对照组,7,BNP,6个月,2,88.14
+Myocardial enzym,K40,对照组,8,BNP,6个月,2,69.66
+Myocardial enzym,K41,对照组,9,BNP,6个月,2,32.51
+Myocardial enzym,K42,对照组,10,BNP,6个月,2,48.95
+Myocardial enzym,K43,对照组,11,BNP,6个月,2,51.51
+Myocardial enzym,K44,对照组,12,BNP,6个月,2,49.85
+Myocardial enzym,K45,对照组,13,BNP,6个月,2,32.24
+Myocardial enzym,K46,对照组,14,BNP,6个月,2,41.43
+Myocardial enzym,K47,对照组,15,BNP,6个月,2,24.45
+Myocardial enzym,K48,对照组,16,BNP,6个月,2,38.45
+Myocardial enzym,K49,对照组,17,BNP,6个月,2,45.39
+Myocardial enzym,K50,对照组,18,BNP,6个月,2,44.04
+Myocardial enzym,K51,对照组,19,BNP,6个月,2,48.7
+Myocardial enzym,K52,对照组,20,BNP,6个月,2,31.65
+Myocardial enzym,K53,对照组,21,BNP,6个月,2,58.64
+Myocardial enzym,K54,对照组,22,BNP,6个月,2,56.53
+Myocardial enzym,K55,对照组,23,BNP,6个月,2,40.41
+Myocardial enzym,K56,对照组,24,BNP,6个月,2,47.97
+Myocardial enzym,K57,对照组,25,BNP,6个月,2,39.17
+Inflammatory plasma markers,C3,试验组,1,IL-6,化疗前,0,100
+Inflammatory plasma markers,C4,试验组,2,IL-6,化疗前,0,135
+Inflammatory plasma markers,C5,试验组,3,IL-6,化疗前,0,103
+Inflammatory plasma markers,C6,试验组,4,IL-6,化疗前,0,263
+Inflammatory plasma markers,C7,试验组,5,IL-6,化疗前,0,221
+Inflammatory plasma markers,C8,试验组,6,IL-6,化疗前,0,210
+Inflammatory plasma markers,C9,试验组,7,IL-6,化疗前,0,179
+Inflammatory plasma markers,C10,试验组,8,IL-6,化疗前,0,189
+Inflammatory plasma markers,C11,试验组,9,IL-6,化疗前,0,219
+Inflammatory plasma markers,C12,试验组,10,IL-6,化疗前,0,208
+Inflammatory plasma markers,C13,试验组,11,IL-6,化疗前,0,137
+Inflammatory plasma markers,C14,试验组,12,IL-6,化疗前,0,121
+Inflammatory plasma markers,C15,试验组,13,IL-6,化疗前,0,99
+Inflammatory plasma markers,C16,试验组,14,IL-6,化疗前,0,213
+Inflammatory plasma markers,C17,试验组,15,IL-6,化疗前,0,270
+Inflammatory plasma markers,C18,试验组,16,IL-6,化疗前,0,136
+Inflammatory plasma markers,C19,试验组,17,IL-6,化疗前,0,254
+Inflammatory plasma markers,C20,试验组,18,IL-6,化疗前,0,129
+Inflammatory plasma markers,C21,试验组,19,IL-6,化疗前,0,136
+Inflammatory plasma markers,C22,试验组,20,IL-6,化疗前,0,155
+Inflammatory plasma markers,C23,试验组,21,IL-6,化疗前,0,225
+Inflammatory plasma markers,C24,试验组,22,IL-6,化疗前,0,136
+Inflammatory plasma markers,C25,试验组,23,IL-6,化疗前,0,205
+Inflammatory plasma markers,C26,试验组,24,IL-6,化疗前,0,209
+Inflammatory plasma markers,C27,试验组,25,IL-6,化疗前,0,196
+Inflammatory plasma markers,D3,试验组,1,IL-6,化疗后3个月,1,50
+Inflammatory plasma markers,D4,试验组,2,IL-6,化疗后3个月,1,141
+Inflammatory plasma markers,D5,试验组,3,IL-6,化疗后3个月,1,123.7
+Inflammatory plasma markers,D6,试验组,4,IL-6,化疗后3个月,1,99
+Inflammatory plasma markers,D7,试验组,5,IL-6,化疗后3个月,1,100
+Inflammatory plasma markers,D8,试验组,6,IL-6,化疗后3个月,1,140
+Inflammatory plasma markers,D9,试验组,7,IL-6,化疗后3个月,1,76
+Inflammatory plasma markers,D10,试验组,8,IL-6,化疗后3个月,1,94
+Inflammatory plasma markers,D11,试验组,9,IL-6,化疗后3个月,1,88
+Inflammatory plasma markers,D12,试验组,10,IL-6,化疗后3个月,1,114
+Inflammatory plasma markers,D13,试验组,11,IL-6,化疗后3个月,1,107
+Inflammatory plasma markers,D14,试验组,12,IL-6,化疗后3个月,1,121
+Inflammatory plasma markers,D15,试验组,13,IL-6,化疗后3个月,1,77
+Inflammatory plasma markers,D16,试验组,14,IL-6,化疗后3个月,1,156
+Inflammatory plasma markers,D17,试验组,15,IL-6,化疗后3个月,1,178
+Inflammatory plasma markers,D18,试验组,16,IL-6,化疗后3个月,1,120
+Inflammatory plasma markers,D19,试验组,17,IL-6,化疗后3个月,1,74
+Inflammatory plasma markers,D20,试验组,18,IL-6,化疗后3个月,1,131
+Inflammatory plasma markers,D21,试验组,19,IL-6,化疗后3个月,1,108
+Inflammatory plasma markers,D22,试验组,20,IL-6,化疗后3个月,1,124
+Inflammatory plasma markers,D23,试验组,21,IL-6,化疗后3个月,1,79
+Inflammatory plasma markers,D24,试验组,22,IL-6,化疗后3个月,1,106
+Inflammatory plasma markers,D25,试验组,23,IL-6,化疗后3个月,1,128
+Inflammatory plasma markers,D26,试验组,24,IL-6,化疗后3个月,1,132
+Inflammatory plasma markers,D27,试验组,25,IL-6,化疗后3个月,1,103
+Inflammatory plasma markers,E3,试验组,1,IL-6,化疗后6个月,2,1.1
+Inflammatory plasma markers,E4,试验组,2,IL-6,化疗后6个月,2,35
+Inflammatory plasma markers,E5,试验组,3,IL-6,化疗后6个月,2,65
+Inflammatory plasma markers,E6,试验组,4,IL-6,化疗后6个月,2,76
+Inflammatory plasma markers,E7,试验组,5,IL-6,化疗后6个月,2,76
+Inflammatory plasma markers,E8,试验组,6,IL-6,化疗后6个月,2,50
+Inflammatory plasma markers,E9,试验组,7,IL-6,化疗后6个月,2,45
+Inflammatory plasma markers,E10,试验组,8,IL-6,化疗后6个月,2,67
+Inflammatory plasma markers,E11,试验组,9,IL-6,化疗后6个月,2,44
+Inflammatory plasma markers,E12,试验组,10,IL-6,化疗后6个月,2,68
+Inflammatory plasma markers,E13,试验组,11,IL-6,化疗后6个月,2,47
+Inflammatory plasma markers,E14,试验组,12,IL-6,化疗后6个月,2,73
+Inflammatory plasma markers,E15,试验组,13,IL-6,化疗后6个月,2,45
+Inflammatory plasma markers,E16,试验组,14,IL-6,化疗后6个月,2,77
+Inflammatory plasma markers,E17,试验组,15,IL-6,化疗后6个月,2,100
+Inflammatory plasma markers,E18,试验组,16,IL-6,化疗后6个月,2,23
+Inflammatory plasma markers,E19,试验组,17,IL-6,化疗后6个月,2,37
+Inflammatory plasma markers,E20,试验组,18,IL-6,化疗后6个月,2,61
+Inflammatory plasma markers,E21,试验组,19,IL-6,化疗后6个月,2,72
+Inflammatory plasma markers,E22,试验组,20,IL-6,化疗后6个月,2,65
+Inflammatory plasma markers,E23,试验组,21,IL-6,化疗后6个月,2,46
+Inflammatory plasma markers,E24,试验组,22,IL-6,化疗后6个月,2,98
+Inflammatory plasma markers,E25,试验组,23,IL-6,化疗后6个月,2,58
+Inflammatory plasma markers,E26,试验组,24,IL-6,化疗后6个月,2,73
+Inflammatory plasma markers,E27,试验组,25,IL-6,化疗后6个月,2,49
+Inflammatory plasma markers,G3,试验组,1,IL-10,化疗前,0,40
+Inflammatory plasma markers,G4,试验组,2,IL-10,化疗前,0,31.62
+Inflammatory plasma markers,G5,试验组,3,IL-10,化疗前,0,83.09
+Inflammatory plasma markers,G6,试验组,4,IL-10,化疗前,0,59.83
+Inflammatory plasma markers,G7,试验组,5,IL-10,化疗前,0,76.94
+Inflammatory plasma markers,G8,试验组,6,IL-10,化疗前,0,46
+Inflammatory plasma markers,G9,试验组,7,IL-10,化疗前,0,87
+Inflammatory plasma markers,G10,试验组,8,IL-10,化疗前,0,55
+Inflammatory plasma markers,G11,试验组,9,IL-10,化疗前,0,59
+Inflammatory plasma markers,G12,试验组,10,IL-10,化疗前,0,86.08
+Inflammatory plasma markers,G13,试验组,11,IL-10,化疗前,0,45.98
+Inflammatory plasma markers,G14,试验组,12,IL-10,化疗前,0,78
+Inflammatory plasma markers,G15,试验组,13,IL-10,化疗前,0,57
+Inflammatory plasma markers,G16,试验组,14,IL-10,化疗前,0,46
+Inflammatory plasma markers,G17,试验组,15,IL-10,化疗前,0,100
+Inflammatory plasma markers,G18,试验组,16,IL-10,化疗前,0,43.22
+Inflammatory plasma markers,G19,试验组,17,IL-10,化疗前,0,74.54
+Inflammatory plasma markers,G20,试验组,18,IL-10,化疗前,0,80.68
+Inflammatory plasma markers,G21,试验组,19,IL-10,化疗前,0,94.33
+Inflammatory plasma markers,G22,试验组,20,IL-10,化疗前,0,53.42
+Inflammatory plasma markers,G23,试验组,21,IL-10,化疗前,0,34.29
+Inflammatory plasma markers,G24,试验组,22,IL-10,化疗前,0,90.76
+Inflammatory plasma markers,G25,试验组,23,IL-10,化疗前,0,67.22
+Inflammatory plasma markers,G26,试验组,24,IL-10,化疗前,0,43.01
+Inflammatory plasma markers,G27,试验组,25,IL-10,化疗前,0,52.89
+Inflammatory plasma markers,H3,试验组,1,IL-10,化疗后3个月,1,10
+Inflammatory plasma markers,H4,试验组,2,IL-10,化疗后3个月,1,112
+Inflammatory plasma markers,H5,试验组,3,IL-10,化疗后3个月,1,106
+Inflammatory plasma markers,H6,试验组,4,IL-10,化疗后3个月,1,157
+Inflammatory plasma markers,H7,试验组,5,IL-10,化疗后3个月,1,91.25
+Inflammatory plasma markers,H8,试验组,6,IL-10,化疗后3个月,1,132.29
+Inflammatory plasma markers,H9,试验组,7,IL-10,化疗后3个月,1,150
+Inflammatory plasma markers,H10,试验组,8,IL-10,化疗后3个月,1,89.99
+Inflammatory plasma markers,H11,试验组,9,IL-10,化疗后3个月,1,137
+Inflammatory plasma markers,H12,试验组,10,IL-10,化疗后3个月,1,163
+Inflammatory plasma markers,H13,试验组,11,IL-10,化疗后3个月,1,133
+Inflammatory plasma markers,H14,试验组,12,IL-10,化疗后3个月,1,99.88
+Inflammatory plasma markers,H15,试验组,13,IL-10,化疗后3个月,1,279
+Inflammatory plasma markers,H16,试验组,14,IL-10,化疗后3个月,1,176
+Inflammatory plasma markers,H17,试验组,15,IL-10,化疗后3个月,1,289
+Inflammatory plasma markers,H18,试验组,16,IL-10,化疗后3个月,1,95.18
+Inflammatory plasma markers,H19,试验组,17,IL-10,化疗后3个月,1,132.74
+Inflammatory plasma markers,H20,试验组,18,IL-10,化疗后3个月,1,163.14
+Inflammatory plasma markers,H21,试验组,19,IL-10,化疗后3个月,1,146.2
+Inflammatory plasma markers,H22,试验组,20,IL-10,化疗后3个月,1,146.09
+Inflammatory plasma markers,H23,试验组,21,IL-10,化疗后3个月,1,94.57
+Inflammatory plasma markers,H24,试验组,22,IL-10,化疗后3个月,1,138.6
+Inflammatory plasma markers,H25,试验组,23,IL-10,化疗后3个月,1,151.22
+Inflammatory plasma markers,H26,试验组,24,IL-10,化疗后3个月,1,121.75
+Inflammatory plasma markers,H27,试验组,25,IL-10,化疗后3个月,1,125.46
+Inflammatory plasma markers,I3,试验组,1,IL-10,化疗后6个月,2,99.73
+Inflammatory plasma markers,I4,试验组,2,IL-10,化疗后6个月,2,78
+Inflammatory plasma markers,I5,试验组,3,IL-10,化疗后6个月,2,407
+Inflammatory plasma markers,I6,试验组,4,IL-10,化疗后6个月,2,109
+Inflammatory plasma markers,I7,试验组,5,IL-10,化疗后6个月,2,173.9
+Inflammatory plasma markers,I8,试验组,6,IL-10,化疗后6个月,2,220
+Inflammatory plasma markers,I9,试验组,7,IL-10,化疗后6个月,2,143
+Inflammatory plasma markers,I10,试验组,8,IL-10,化疗后6个月,2,372
+Inflammatory plasma markers,I11,试验组,9,IL-10,化疗后6个月,2,412
+Inflammatory plasma markers,I12,试验组,10,IL-10,化疗后6个月,2,307.3
+Inflammatory plasma markers,I13,试验组,11,IL-10,化疗后6个月,2,214
+Inflammatory plasma markers,I14,试验组,12,IL-10,化疗后6个月,2,267
+Inflammatory plasma markers,I15,试验组,13,IL-10,化疗后6个月,2,259
+Inflammatory plasma markers,I16,试验组,14,IL-10,化疗后6个月,2,128
+Inflammatory plasma markers,I17,试验组,15,IL-10,化疗后6个月,2,317
+Inflammatory plasma markers,I18,试验组,16,IL-10,化疗后6个月,2,206.56
+Inflammatory plasma markers,I19,试验组,17,IL-10,化疗后6个月,2,190.77
+Inflammatory plasma markers,I20,试验组,18,IL-10,化疗后6个月,2,285.78
+Inflammatory plasma markers,I21,试验组,19,IL-10,化疗后6个月,2,346.93
+Inflammatory plasma markers,I22,试验组,20,IL-10,化疗后6个月,2,348.57
+Inflammatory plasma markers,I23,试验组,21,IL-10,化疗后6个月,2,263.47
+Inflammatory plasma markers,I24,试验组,22,IL-10,化疗后6个月,2,182.84
+Inflammatory plasma markers,I25,试验组,23,IL-10,化疗后6个月,2,235
+Inflammatory plasma markers,I26,试验组,24,IL-10,化疗后6个月,2,221.5
+Inflammatory plasma markers,I27,试验组,25,IL-10,化疗后6个月,2,158.51
+Inflammatory plasma markers,C32,对照组,1,IL-6,化疗前,0,99
+Inflammatory plasma markers,C33,对照组,2,IL-6,化疗前,0,132
+Inflammatory plasma markers,C34,对照组,3,IL-6,化疗前,0,112
+Inflammatory plasma markers,C35,对照组,4,IL-6,化疗前,0,200
+Inflammatory plasma markers,C36,对照组,5,IL-6,化疗前,0,214
+Inflammatory plasma markers,C37,对照组,6,IL-6,化疗前,0,106
+Inflammatory plasma markers,C38,对照组,7,IL-6,化疗前,0,234
+Inflammatory plasma markers,C39,对照组,8,IL-6,化疗前,0,215
+Inflammatory plasma markers,C40,对照组,9,IL-6,化疗前,0,100
+Inflammatory plasma markers,C41,对照组,10,IL-6,化疗前,0,261
+Inflammatory plasma markers,C42,对照组,11,IL-6,化疗前,0,143
+Inflammatory plasma markers,C43,对照组,12,IL-6,化疗前,0,211
+Inflammatory plasma markers,C44,对照组,13,IL-6,化疗前,0,178
+Inflammatory plasma markers,C45,对照组,14,IL-6,化疗前,0,214
+Inflammatory plasma markers,C46,对照组,15,IL-6,化疗前,0,280
+Inflammatory plasma markers,C47,对照组,16,IL-6,化疗前,0,130
+Inflammatory plasma markers,C48,对照组,17,IL-6,化疗前,0,121
+Inflammatory plasma markers,C49,对照组,18,IL-6,化疗前,0,185
+Inflammatory plasma markers,C50,对照组,19,IL-6,化疗前,0,106
+Inflammatory plasma markers,C51,对照组,20,IL-6,化疗前,0,200
+Inflammatory plasma markers,C52,对照组,21,IL-6,化疗前,0,207
+Inflammatory plasma markers,C53,对照组,22,IL-6,化疗前,0,220
+Inflammatory plasma markers,C54,对照组,23,IL-6,化疗前,0,164
+Inflammatory plasma markers,C55,对照组,24,IL-6,化疗前,0,198
+Inflammatory plasma markers,C56,对照组,25,IL-6,化疗前,0,260
+Inflammatory plasma markers,D32,对照组,1,IL-6,化疗后3个月,1,104
+Inflammatory plasma markers,D33,对照组,2,IL-6,化疗后3个月,1,206
+Inflammatory plasma markers,D34,对照组,3,IL-6,化疗后3个月,1,182
+Inflammatory plasma markers,D35,对照组,4,IL-6,化疗后3个月,1,228
+Inflammatory plasma markers,D36,对照组,5,IL-6,化疗后3个月,1,248
+Inflammatory plasma markers,D37,对照组,6,IL-6,化疗后3个月,1,227
+Inflammatory plasma markers,D38,对照组,7,IL-6,化疗后3个月,1,296
+Inflammatory plasma markers,D39,对照组,8,IL-6,化疗后3个月,1,228
+Inflammatory plasma markers,D40,对照组,9,IL-6,化疗后3个月,1,127
+Inflammatory plasma markers,D41,对照组,10,IL-6,化疗后3个月,1,265
+Inflammatory plasma markers,D42,对照组,11,IL-6,化疗后3个月,1,173
+Inflammatory plasma markers,D43,对照组,12,IL-6,化疗后3个月,1,235
+Inflammatory plasma markers,D44,对照组,13,IL-6,化疗后3个月,1,221
+Inflammatory plasma markers,D45,对照组,14,IL-6,化疗后3个月,1,233
+Inflammatory plasma markers,D46,对照组,15,IL-6,化疗后3个月,1,337
+Inflammatory plasma markers,D47,对照组,16,IL-6,化疗后3个月,1,224
+Inflammatory plasma markers,D48,对照组,17,IL-6,化疗后3个月,1,214
+Inflammatory plasma markers,D49,对照组,18,IL-6,化疗后3个月,1,295
+Inflammatory plasma markers,D50,对照组,19,IL-6,化疗后3个月,1,118
+Inflammatory plasma markers,D51,对照组,20,IL-6,化疗后3个月,1,203
+Inflammatory plasma markers,D52,对照组,21,IL-6,化疗后3个月,1,323
+Inflammatory plasma markers,D53,对照组,22,IL-6,化疗后3个月,1,202
+Inflammatory plasma markers,D54,对照组,23,IL-6,化疗后3个月,1,198
+Inflammatory plasma markers,D55,对照组,24,IL-6,化疗后3个月,1,171
+Inflammatory plasma markers,D56,对照组,25,IL-6,化疗后3个月,1,255
+Inflammatory plasma markers,E32,对照组,1,IL-6,化疗后6个月,2,115
+Inflammatory plasma markers,E33,对照组,2,IL-6,化疗后6个月,2,159
+Inflammatory plasma markers,E34,对照组,3,IL-6,化疗后6个月,2,204
+Inflammatory plasma markers,E35,对照组,4,IL-6,化疗后6个月,2,215
+Inflammatory plasma markers,E36,对照组,5,IL-6,化疗后6个月,2,172
+Inflammatory plasma markers,E37,对照组,6,IL-6,化疗后6个月,2,232
+Inflammatory plasma markers,E38,对照组,7,IL-6,化疗后6个月,2,259
+Inflammatory plasma markers,E39,对照组,8,IL-6,化疗后6个月,2,183
+Inflammatory plasma markers,E40,对照组,9,IL-6,化疗后6个月,2,160
+Inflammatory plasma markers,E41,对照组,10,IL-6,化疗后6个月,2,195
+Inflammatory plasma markers,E42,对照组,11,IL-6,化疗后6个月,2,184
+Inflammatory plasma markers,E43,对照组,12,IL-6,化疗后6个月,2,185
+Inflammatory plasma markers,E44,对照组,13,IL-6,化疗后6个月,2,184
+Inflammatory plasma markers,E45,对照组,14,IL-6,化疗后6个月,2,161
+Inflammatory plasma markers,E46,对照组,15,IL-6,化疗后6个月,2,304
+Inflammatory plasma markers,E47,对照组,16,IL-6,化疗后6个月,2,137
+Inflammatory plasma markers,E48,对照组,17,IL-6,化疗后6个月,2,180
+Inflammatory plasma markers,E49,对照组,18,IL-6,化疗后6个月,2,225
+Inflammatory plasma markers,E50,对照组,19,IL-6,化疗后6个月,2,206
+Inflammatory plasma markers,E51,对照组,20,IL-6,化疗后6个月,2,226
+Inflammatory plasma markers,E52,对照组,21,IL-6,化疗后6个月,2,210
+Inflammatory plasma markers,E53,对照组,22,IL-6,化疗后6个月,2,228
+Inflammatory plasma markers,E54,对照组,23,IL-6,化疗后6个月,2,164
+Inflammatory plasma markers,E55,对照组,24,IL-6,化疗后6个月,2,213
+Inflammatory plasma markers,E56,对照组,25,IL-6,化疗后6个月,2,155
+Inflammatory plasma markers,G32,对照组,1,IL-10,化疗前,0,132.9
+Inflammatory plasma markers,G33,对照组,2,IL-10,化疗前,0,74
+Inflammatory plasma markers,G34,对照组,3,IL-10,化疗前,0,29
+Inflammatory plasma markers,G35,对照组,4,IL-10,化疗前,0,71.6
+Inflammatory plasma markers,G36,对照组,5,IL-10,化疗前,0,32.8
+Inflammatory plasma markers,G37,对照组,6,IL-10,化疗前,0,63.87
+Inflammatory plasma markers,G38,对照组,7,IL-10,化疗前,0,49.56
+Inflammatory plasma markers,G39,对照组,8,IL-10,化疗前,0,83
+Inflammatory plasma markers,G40,对照组,9,IL-10,化疗前,0,61.7
+Inflammatory plasma markers,G41,对照组,10,IL-10,化疗前,0,83
+Inflammatory plasma markers,G42,对照组,11,IL-10,化疗前,0,62.7
+Inflammatory plasma markers,G43,对照组,12,IL-10,化疗前,0,8.13
+Inflammatory plasma markers,G44,对照组,13,IL-10,化疗前,0,56
+Inflammatory plasma markers,G45,对照组,14,IL-10,化疗前,0,153
+Inflammatory plasma markers,G46,对照组,15,IL-10,化疗前,0,9
+Inflammatory plasma markers,G47,对照组,16,IL-10,化疗前,0,94.53
+Inflammatory plasma markers,G48,对照组,17,IL-10,化疗前,0,63.99
+Inflammatory plasma markers,G49,对照组,18,IL-10,化疗前,0,90.96
+Inflammatory plasma markers,G50,对照组,19,IL-10,化疗前,0,57.65
+Inflammatory plasma markers,G51,对照组,20,IL-10,化疗前,0,81.84
+Inflammatory plasma markers,G52,对照组,21,IL-10,化疗前,0,102.09
+Inflammatory plasma markers,G53,对照组,22,IL-10,化疗前,0,17.39
+Inflammatory plasma markers,G54,对照组,23,IL-10,化疗前,0,20.52
+Inflammatory plasma markers,G55,对照组,24,IL-10,化疗前,0,21.5
+Inflammatory plasma markers,G56,对照组,25,IL-10,化疗前,0,96.35
+Inflammatory plasma markers,H32,对照组,1,IL-10,化疗后3个月,1,160
+Inflammatory plasma markers,H33,对照组,2,IL-10,化疗后3个月,1,60
+Inflammatory plasma markers,H34,对照组,3,IL-10,化疗后3个月,1,32
+Inflammatory plasma markers,H35,对照组,4,IL-10,化疗后3个月,1,94.8
+Inflammatory plasma markers,H36,对照组,5,IL-10,化疗后3个月,1,97
+Inflammatory plasma markers,H37,对照组,6,IL-10,化疗后3个月,1,16.7
+Inflammatory plasma markers,H38,对照组,7,IL-10,化疗后3个月,1,26
+Inflammatory plasma markers,H39,对照组,8,IL-10,化疗后3个月,1,20
+Inflammatory plasma markers,H40,对照组,9,IL-10,化疗后3个月,1,71.78
+Inflammatory plasma markers,H41,对照组,10,IL-10,化疗后3个月,1,76
+Inflammatory plasma markers,H42,对照组,11,IL-10,化疗后3个月,1,89
+Inflammatory plasma markers,H43,对照组,12,IL-10,化疗后3个月,1,6.4
+Inflammatory plasma markers,H44,对照组,13,IL-10,化疗后3个月,1,81
+Inflammatory plasma markers,H45,对照组,14,IL-10,化疗后3个月,1,121
+Inflammatory plasma markers,H46,对照组,15,IL-10,化疗后3个月,1,33
+Inflammatory plasma markers,H47,对照组,16,IL-10,化疗后3个月,1,92.26
+Inflammatory plasma markers,H48,对照组,17,IL-10,化疗后3个月,1,53.06
+Inflammatory plasma markers,H49,对照组,18,IL-10,化疗后3个月,1,130.97
+Inflammatory plasma markers,H50,对照组,19,IL-10,化疗后3个月,1,82.8
+Inflammatory plasma markers,H51,对照组,20,IL-10,化疗后3个月,1,21.76
+Inflammatory plasma markers,H52,对照组,21,IL-10,化疗后3个月,1,41.85
+Inflammatory plasma markers,H53,对照组,22,IL-10,化疗后3个月,1,28.9
+Inflammatory plasma markers,H54,对照组,23,IL-10,化疗后3个月,1,111.71
+Inflammatory plasma markers,H55,对照组,24,IL-10,化疗后3个月,1,56.65
+Inflammatory plasma markers,H56,对照组,25,IL-10,化疗后3个月,1,36.45
+Inflammatory plasma markers,I32,对照组,1,IL-10,化疗后6个月,2,132
+Inflammatory plasma markers,I33,对照组,2,IL-10,化疗后6个月,2,48
+Inflammatory plasma markers,I34,对照组,3,IL-10,化疗后6个月,2,65
+Inflammatory plasma markers,I35,对照组,4,IL-10,化疗后6个月,2,83.43
+Inflammatory plasma markers,I36,对照组,5,IL-10,化疗后6个月,2,46
+Inflammatory plasma markers,I37,对照组,6,IL-10,化疗后6个月,2,17.9
+Inflammatory plasma markers,I38,对照组,7,IL-10,化疗后6个月,2,76
+Inflammatory plasma markers,I39,对照组,8,IL-10,化疗后6个月,2,23.9
+Inflammatory plasma markers,I40,对照组,9,IL-10,化疗后6个月,2,76
+Inflammatory plasma markers,I41,对照组,10,IL-10,化疗后6个月,2,160
+Inflammatory plasma markers,I42,对照组,11,IL-10,化疗后6个月,2,103
+Inflammatory plasma markers,I43,对照组,12,IL-10,化疗后6个月,2,45
+Inflammatory plasma markers,I44,对照组,13,IL-10,化疗后6个月,2,64
+Inflammatory plasma markers,I45,对照组,14,IL-10,化疗后6个月,2,68
+Inflammatory plasma markers,I46,对照组,15,IL-10,化疗后6个月,2,24
+Inflammatory plasma markers,I47,对照组,16,IL-10,化疗后6个月,2,93.67
+Inflammatory plasma markers,I48,对照组,17,IL-10,化疗后6个月,2,46.15
+Inflammatory plasma markers,I49,对照组,18,IL-10,化疗后6个月,2,95.15
+Inflammatory plasma markers,I50,对照组,19,IL-10,化疗后6个月,2,84.26
+Inflammatory plasma markers,I51,对照组,20,IL-10,化疗后6个月,2,79.18
+Inflammatory plasma markers,I52,对照组,21,IL-10,化疗后6个月,2,82.47
+Inflammatory plasma markers,I53,对照组,22,IL-10,化疗后6个月,2,71.66
+Inflammatory plasma markers,I54,对照组,23,IL-10,化疗后6个月,2,42.88
+Inflammatory plasma markers,I55,对照组,24,IL-10,化疗后6个月,2,46.12
+Inflammatory plasma markers,I56,对照组,25,IL-10,化疗后6个月,2,46.59
+SOD,B3,试验组,1,SOD,化疗前,0,955.24
+SOD,B4,试验组,2,SOD,化疗前,0,1010.93
+SOD,B5,试验组,3,SOD,化疗前,0,1136.01
+SOD,B6,试验组,4,SOD,化疗前,0,993.64
+SOD,B7,试验组,5,SOD,化疗前,0,877.85
+SOD,B8,试验组,6,SOD,化疗前,0,860.31
+SOD,B9,试验组,7,SOD,化疗前,0,1019.63
+SOD,B10,试验组,8,SOD,化疗前,0,796.91
+SOD,B11,试验组,9,SOD,化疗前,0,368.36
+SOD,B12,试验组,10,SOD,化疗前,0,875.441754856335
+SOD,B13,试验组,11,SOD,化疗前,0,883.61
+SOD,B14,试验组,12,SOD,化疗前,0,891.57
+SOD,B15,试验组,13,SOD,化疗前,0,1010.50225963339
+SOD,B16,试验组,14,SOD,化疗前,0,877.022774002265
+SOD,B17,试验组,15,SOD,化疗前,0,1064.25
+SOD,B18,试验组,16,SOD,化疗前,0,762.724292226572
+SOD,B19,试验组,17,SOD,化疗前,0,937.903548112559
+SOD,B20,试验组,18,SOD,化疗前,0,689.39619869008
+SOD,B21,试验组,19,SOD,化疗前,0,1082.99004496226
+SOD,B22,试验组,20,SOD,化疗前,0,759.858098654789
+SOD,B23,试验组,21,SOD,化疗前,0,1034.45
+SOD,B24,试验组,22,SOD,化疗前,0,727.49
+SOD,B25,试验组,23,SOD,化疗前,0,916.9
+SOD,B26,试验组,24,SOD,化疗前,0,658.41
+SOD,B27,试验组,25,SOD,化疗前,0,896.05
+SOD,C3,试验组,1,SOD,化疗后3个月,1,1002.27
+SOD,C4,试验组,2,SOD,化疗后3个月,1,862.99
+SOD,C5,试验组,3,SOD,化疗后3个月,1,206.69
+SOD,C6,试验组,4,SOD,化疗后3个月,1,782.68
+SOD,C7,试验组,5,SOD,化疗后3个月,1,180.97
+SOD,C8,试验组,6,SOD,化疗后3个月,1,983.62
+SOD,C9,试验组,7,SOD,化疗后3个月,1,799.51
+SOD,C10,试验组,8,SOD,化疗后3个月,1,1114.67
+SOD,C11,试验组,9,SOD,化疗后3个月,1,336.55
+SOD,C12,试验组,10,SOD,化疗后3个月,1,759.700856038588
+SOD,C13,试验组,11,SOD,化疗后3个月,1,585.29875084941
+SOD,C14,试验组,12,SOD,化疗后3个月,1,648.544672950278
+SOD,C15,试验组,13,SOD,化疗后3个月,1,910.328762598277
+SOD,C16,试验组,14,SOD,化疗后3个月,1,672.86
+SOD,C17,试验组,15,SOD,化疗后3个月,1,624.734892259737
+SOD,C18,试验组,16,SOD,化疗后3个月,1,613.96
+SOD,C19,试验组,17,SOD,化疗后3个月,1,710.21
+SOD,C20,试验组,18,SOD,化疗后3个月,1,678.65
+SOD,C21,试验组,19,SOD,化疗后3个月,1,854.399245736147
+SOD,C22,试验组,20,SOD,化疗后3个月,1,573.93
+SOD,C23,试验组,21,SOD,化疗后3个月,1,1048.24
+SOD,C24,试验组,22,SOD,化疗后3个月,1,867.27
+SOD,C25,试验组,23,SOD,化疗后3个月,1,693.86
+SOD,C26,试验组,24,SOD,化疗后3个月,1,633.26
+SOD,C27,试验组,25,SOD,化疗后3个月,1,791.76
+SOD,D3,试验组,1,SOD,化疗后6个月,2,909.27
+SOD,D4,试验组,2,SOD,化疗后6个月,2,672.79
+SOD,D5,试验组,3,SOD,化疗后6个月,2,869.73
+SOD,D6,试验组,4,SOD,化疗后6个月,2,976.49
+SOD,D7,试验组,5,SOD,化疗后6个月,2,198.32
+SOD,D8,试验组,6,SOD,化疗后6个月,2,521.77
+SOD,D9,试验组,7,SOD,化疗后6个月,2,829.66
+SOD,D10,试验组,8,SOD,化疗后6个月,2,490.3
+SOD,D11,试验组,9,SOD,化疗后6个月,2,809.94
+SOD,D12,试验组,10,SOD,化疗后6个月,2,610.69
+SOD,D13,试验组,11,SOD,化疗后6个月,2,422.570792483859
+SOD,D14,试验组,12,SOD,化疗后6个月,2,588.164066584819
+SOD,D15,试验组,13,SOD,化疗后6个月,2,854.71
+SOD,D16,试验组,14,SOD,化疗后6个月,2,642.148076433328
+SOD,D17,试验组,15,SOD,化疗后6个月,2,932.87
+SOD,D18,试验组,16,SOD,化疗后6个月,2,594.71
+SOD,D19,试验组,17,SOD,化疗后6个月,2,667.27
+SOD,D20,试验组,18,SOD,化疗后6个月,2,898.31
+SOD,D21,试验组,19,SOD,化疗后6个月,2,683.63
+SOD,D22,试验组,20,SOD,化疗后6个月,2,677.85
+SOD,D23,试验组,21,SOD,化疗后6个月,2,868.16
+SOD,D24,试验组,22,SOD,化疗后6个月,2,685.35
+SOD,D25,试验组,23,SOD,化疗后6个月,2,966.02
+SOD,D26,试验组,24,SOD,化疗后6个月,2,539.64
+SOD,D27,试验组,25,SOD,化疗后6个月,2,332.31
+SOD,G3,对照组,1,SOD,化疗前,0,935.61
+SOD,G4,对照组,2,SOD,化疗前,0,861.65
+SOD,G5,对照组,3,SOD,化疗前,0,1090.52
+SOD,G6,对照组,4,SOD,化疗前,0,664.34
+SOD,G7,对照组,5,SOD,化疗前,0,794.457083509629
+SOD,G8,对照组,6,SOD,化疗前,0,863.022010555379
+SOD,G9,对照组,7,SOD,化疗前,0,1183.79169830081
+SOD,G10,对照组,8,SOD,化疗前,0,715.836861998608
+SOD,G11,对照组,9,SOD,化疗前,0,1044.93369345756
+SOD,G12,对照组,10,SOD,化疗前,0,949.724627989706
+SOD,G13,对照组,11,SOD,化疗前,0,841.227991574169
+SOD,G14,对照组,12,SOD,化疗前,0,876.61
+SOD,G15,对照组,13,SOD,化疗前,0,831.171809074767
+SOD,G16,对照组,14,SOD,化疗前,0,870.661943508139
+SOD,G17,对照组,15,SOD,化疗前,0,894.12
+SOD,G18,对照组,16,SOD,化疗前,0,926.436448974157
+SOD,G19,对照组,17,SOD,化疗前,0,723.541344741965
+SOD,G20,对照组,18,SOD,化疗前,0,869.151882408055
+SOD,G21,对照组,19,SOD,化疗前,0,955.242668190848
+SOD,G22,对照组,20,SOD,化疗前,0,907.07
+SOD,G23,对照组,21,SOD,化疗前,0,824.28
+SOD,G24,对照组,22,SOD,化疗前,0,872.47
+SOD,G25,对照组,23,SOD,化疗前,0,857.24
+SOD,G26,对照组,24,SOD,化疗前,0,815.58
+SOD,G27,对照组,25,SOD,化疗前,0,1007.34
+SOD,H3,对照组,1,SOD,化疗后3个月,1,678.85
+SOD,H4,对照组,2,SOD,化疗后3个月,1,825.7
+SOD,H5,对照组,3,SOD,化疗后3个月,1,787.84
+SOD,H6,对照组,4,SOD,化疗后3个月,1,1162.19
+SOD,H7,对照组,5,SOD,化疗后3个月,1,762.01
+SOD,H8,对照组,6,SOD,化疗后3个月,1,750.885409323118
+SOD,H9,对照组,7,SOD,化疗后3个月,1,957.8
+SOD,H10,对照组,8,SOD,化疗后3个月,1,693.74
+SOD,H11,对照组,9,SOD,化疗后3个月,1,1135.85
+SOD,H12,对照组,10,SOD,化疗后3个月,1,787.436959739987
+SOD,H13,对照组,11,SOD,化疗后3个月,1,751.41
+SOD,H14,对照组,12,SOD,化疗后3个月,1,781.74
+SOD,H15,对照组,13,SOD,化疗后3个月,1,820.592615863534
+SOD,H16,对照组,14,SOD,化疗后3个月,1,1114.6977201119
+SOD,H17,对照组,15,SOD,化疗后3个月,1,960.073511017975
+SOD,H18,对照组,16,SOD,化疗后3个月,1,1040.94333993659
+SOD,H19,对照组,17,SOD,化疗后3个月,1,629.08
+SOD,H20,对照组,18,SOD,化疗后3个月,1,995.7
+SOD,H21,对照组,19,SOD,化疗后3个月,1,802.08
+SOD,H22,对照组,20,SOD,化疗后3个月,1,902.477092877937
+SOD,H23,对照组,21,SOD,化疗后3个月,1,651.55
+SOD,H24,对照组,22,SOD,化疗后3个月,1,801.48
+SOD,H25,对照组,23,SOD,化疗后3个月,1,737.81
+SOD,H26,对照组,24,SOD,化疗后3个月,1,803.84
+SOD,H27,对照组,25,SOD,化疗后3个月,1,778.23
+SOD,I3,对照组,1,SOD,化疗后6个月,2,960.89
+SOD,I4,对照组,2,SOD,化疗后6个月,2,654.74
+SOD,I5,对照组,3,SOD,化疗后6个月,2,350.65
+SOD,I6,对照组,4,SOD,化疗后6个月,2,1084.53
+SOD,I7,对照组,5,SOD,化疗后6个月,2,638.254536355571
+SOD,I8,对照组,6,SOD,化疗后6个月,2,716.634421539826
+SOD,I9,对照组,7,SOD,化疗后6个月,2,773.50611753414
+SOD,I10,对照组,8,SOD,化疗后6个月,2,645.99
+SOD,I11,对照组,9,SOD,化疗后6个月,2,915.445133710374
+SOD,I12,对照组,10,SOD,化疗后6个月,2,789.438741137493
+SOD,I13,对照组,11,SOD,化疗后6个月,2,1017.32
+SOD,I14,对照组,12,SOD,化疗后6个月,2,840.317980910648
+SOD,I15,对照组,13,SOD,化疗后6个月,2,1214.92793670277
+SOD,I16,对照组,14,SOD,化疗后6个月,2,580.496508627825
+SOD,I17,对照组,15,SOD,化疗后6个月,2,894.163306475139
+SOD,I18,对照组,16,SOD,化疗后6个月,2,696.677033711765
+SOD,I19,对照组,17,SOD,化疗后6个月,2,912.635769710966
+SOD,I20,对照组,18,SOD,化疗后6个月,2,911.076629707837
+SOD,I21,对照组,19,SOD,化疗后6个月,2,787.24
+SOD,I22,对照组,20,SOD,化疗后6个月,2,789.23
+SOD,I23,对照组,21,SOD,化疗后6个月,2,888.18
+SOD,I24,对照组,22,SOD,化疗后6个月,2,642.97
+SOD,I25,对照组,23,SOD,化疗后6个月,2,678.54
+SOD,I26,对照组,24,SOD,化疗后6个月,2,827.3
+SOD,I27,对照组,25,SOD,化疗后6个月,2,985.91
+NO,C3,试验组,1,NO,化疗前,0,111.38
+NO,C4,试验组,2,NO,化疗前,0,77.15
+NO,C5,试验组,3,NO,化疗前,0,87.46
+NO,C6,试验组,4,NO,化疗前,0,82.82
+NO,C7,试验组,5,NO,化疗前,0,56.92
+NO,C8,试验组,6,NO,化疗前,0,110.63
+NO,C9,试验组,7,NO,化疗前,0,91.91
+NO,C10,试验组,8,NO,化疗前,0,93.74
+NO,C11,试验组,9,NO,化疗前,0,109.49
+NO,C12,试验组,10,NO,化疗前,0,67.65
+NO,C13,试验组,11,NO,化疗前,0,84.72
+NO,C14,试验组,12,NO,化疗前,0,82.38
+NO,C15,试验组,13,NO,化疗前,0,96.81
+NO,C16,试验组,14,NO,化疗前,0,91.7
+NO,C17,试验组,15,NO,化疗前,0,111.89
+NO,C18,试验组,16,NO,化疗前,0,85.93
+NO,C19,试验组,17,NO,化疗前,0,83.67
+NO,C20,试验组,18,NO,化疗前,0,97
+NO,C21,试验组,19,NO,化疗前,0,62.83
+NO,C22,试验组,20,NO,化疗前,0,105.1
+NO,C23,试验组,21,NO,化疗前,0,71.91
+NO,C24,试验组,22,NO,化疗前,0,87.74
+NO,C25,试验组,23,NO,化疗前,0,56.02
+NO,C26,试验组,24,NO,化疗前,0,67.71
+NO,C27,试验组,25,NO,化疗前,0,66.32
+NO,D3,试验组,1,NO,化疗后3个月,1,103.42
+NO,D4,试验组,2,NO,化疗后3个月,1,72.98
+NO,D5,试验组,3,NO,化疗后3个月,1,82.98
+NO,D6,试验组,4,NO,化疗后3个月,1,100.9
+NO,D7,试验组,5,NO,化疗后3个月,1,64.32
+NO,D8,试验组,6,NO,化疗后3个月,1,95.98
+NO,D9,试验组,7,NO,化疗后3个月,1,80.55
+NO,D10,试验组,8,NO,化疗后3个月,1,91.95
+NO,D11,试验组,9,NO,化疗后3个月,1,103.95
+NO,D12,试验组,10,NO,化疗后3个月,1,63.67
+NO,D13,试验组,11,NO,化疗后3个月,1,81.72
+NO,D14,试验组,12,NO,化疗后3个月,1,80.16
+NO,D15,试验组,13,NO,化疗后3个月,1,93.58
+NO,D16,试验组,14,NO,化疗后3个月,1,86.58
+NO,D17,试验组,15,NO,化疗后3个月,1,131.34
+NO,D18,试验组,16,NO,化疗后3个月,1,76.35
+NO,D19,试验组,17,NO,化疗后3个月,1,96.23
+NO,D20,试验组,18,NO,化疗后3个月,1,75.62
+NO,D21,试验组,19,NO,化疗后3个月,1,39.31
+NO,D22,试验组,20,NO,化疗后3个月,1,43.08
+NO,D23,试验组,21,NO,化疗后3个月,1,49.12
+NO,D24,试验组,22,NO,化疗后3个月,1,48.68
+NO,D25,试验组,23,NO,化疗后3个月,1,70.54
+NO,D26,试验组,24,NO,化疗后3个月,1,75.95
+NO,D27,试验组,25,NO,化疗后3个月,1,45.54
+NO,E3,试验组,1,NO,化疗后6个月,2,101.41
+NO,E4,试验组,2,NO,化疗后6个月,2,62.82
+NO,E5,试验组,3,NO,化疗后6个月,2,80.44
+NO,E6,试验组,4,NO,化疗后6个月,2,53.68
+NO,E7,试验组,5,NO,化疗后6个月,2,65.04
+NO,E8,试验组,6,NO,化疗后6个月,2,93.09
+NO,E9,试验组,7,NO,化疗后6个月,2,76.6
+NO,E10,试验组,8,NO,化疗后6个月,2,89.25
+NO,E11,试验组,9,NO,化疗后6个月,2,100.9
+NO,E12,试验组,10,NO,化疗后6个月,2,105.88
+NO,E13,试验组,11,NO,化疗后6个月,2,76.33
+NO,E14,试验组,12,NO,化疗后6个月,2,78.09
+NO,E15,试验组,13,NO,化疗后6个月,2,86.74
+NO,E16,试验组,14,NO,化疗后6个月,2,80.97
+NO,E17,试验组,15,NO,化疗后6个月,2,148.52
+NO,E18,试验组,16,NO,化疗后6个月,2,50.18
+NO,E19,试验组,17,NO,化疗后6个月,2,43.34
+NO,E20,试验组,18,NO,化疗后6个月,2,66.43
+NO,E21,试验组,19,NO,化疗后6个月,2,64.3
+NO,E22,试验组,20,NO,化疗后6个月,2,49.93
+NO,E23,试验组,21,NO,化疗后6个月,2,86.73
+NO,E24,试验组,22,NO,化疗后6个月,2,32.92
+NO,E25,试验组,23,NO,化疗后6个月,2,47.97
+NO,E26,试验组,24,NO,化疗后6个月,2,101.63
+NO,E27,试验组,25,NO,化疗后6个月,2,33.12
+NO,I3,对照组,1,NO,化疗前,0,90.42
+NO,I4,对照组,2,NO,化疗前,0,82.8
+NO,I5,对照组,3,NO,化疗前,0,82.59
+NO,I6,对照组,4,NO,化疗前,0,71.82
+NO,I7,对照组,5,NO,化疗前,0,107.45
+NO,I8,对照组,6,NO,化疗前,0,81.2
+NO,I9,对照组,7,NO,化疗前,0,73
+NO,I10,对照组,8,NO,化疗前,0,102.15
+NO,I11,对照组,9,NO,化疗前,0,79.91
+NO,I12,对照组,10,NO,化疗前,0,74.77
+NO,I13,对照组,11,NO,化疗前,0,78.94
+NO,I14,对照组,12,NO,化疗前,0,71.12
+NO,I15,对照组,13,NO,化疗前,0,67.27
+NO,I16,对照组,14,NO,化疗前,0,118.72
+NO,I17,对照组,15,NO,化疗前,0,106.44
+NO,I18,对照组,16,NO,化疗前,0,87.42
+NO,I19,对照组,17,NO,化疗前,0,65.34
+NO,I20,对照组,18,NO,化疗前,0,60.87
+NO,I21,对照组,19,NO,化疗前,0,80.59
+NO,I22,对照组,20,NO,化疗前,0,104.25
+NO,I23,对照组,21,NO,化疗前,0,64.29
+NO,I24,对照组,22,NO,化疗前,0,50.21
+NO,I25,对照组,23,NO,化疗前,0,62.63
+NO,I26,对照组,24,NO,化疗前,0,107.79
+NO,I27,对照组,25,NO,化疗前,0,108.6
+NO,J3,对照组,1,NO,化疗后3个月,1,72.4
+NO,J4,对照组,2,NO,化疗后3个月,1,63.12
+NO,J5,对照组,3,NO,化疗后3个月,1,68.13
+NO,J6,对照组,4,NO,化疗后3个月,1,57.61
+NO,J7,对照组,5,NO,化疗后3个月,1,118.95
+NO,J8,对照组,6,NO,化疗后3个月,1,43.48
+NO,J9,对照组,7,NO,化疗后3个月,1,72.46
+NO,J10,对照组,8,NO,化疗后3个月,1,101.66
+NO,J11,对照组,9,NO,化疗后3个月,1,59.86
+NO,J12,对照组,10,NO,化疗后3个月,1,74.02
+NO,J13,对照组,11,NO,化疗后3个月,1,81.77
+NO,J14,对照组,12,NO,化疗后3个月,1,47.37
+NO,J15,对照组,13,NO,化疗后3个月,1,35.31
+NO,J16,对照组,14,NO,化疗后3个月,1,75.73
+NO,J17,对照组,15,NO,化疗后3个月,1,64.12
+NO,J18,对照组,16,NO,化疗后3个月,1,62.09
+NO,J19,对照组,17,NO,化疗后3个月,1,61.73
+NO,J20,对照组,18,NO,化疗后3个月,1,40.37
+NO,J21,对照组,19,NO,化疗后3个月,1,65.57
+NO,J22,对照组,20,NO,化疗后3个月,1,66.02
+NO,J23,对照组,21,NO,化疗后3个月,1,48.38
+NO,J24,对照组,22,NO,化疗后3个月,1,89.56
+NO,J25,对照组,23,NO,化疗后3个月,1,52.65
+NO,J26,对照组,24,NO,化疗后3个月,1,51.86
+NO,J27,对照组,25,NO,化疗后3个月,1,65.17
+NO,K3,对照组,1,NO,化疗后6个月,2,58.82
+NO,K4,对照组,2,NO,化疗后6个月,2,40.95
+NO,K5,对照组,3,NO,化疗后6个月,2,50.1
+NO,K6,对照组,4,NO,化疗后6个月,2,60.64
+NO,K7,对照组,5,NO,化疗后6个月,2,108.11
+NO,K8,对照组,6,NO,化疗后6个月,2,63.71
+NO,K9,对照组,7,NO,化疗后6个月,2,59.97
+NO,K10,对照组,8,NO,化疗后6个月,2,42.25
+NO,K11,对照组,9,NO,化疗后6个月,2,33.73
+NO,K12,对照组,10,NO,化疗后6个月,2,53.97
+NO,K13,对照组,11,NO,化疗后6个月,2,48.28
+NO,K14,对照组,12,NO,化疗后6个月,2,80.9
+NO,K15,对照组,13,NO,化疗后6个月,2,43.22
+NO,K16,对照组,14,NO,化疗后6个月,2,98.99
+NO,K17,对照组,15,NO,化疗后6个月,2,45.63
+NO,K18,对照组,16,NO,化疗后6个月,2,38.82
+NO,K19,对照组,17,NO,化疗后6个月,2,53.29
+NO,K20,对照组,18,NO,化疗后6个月,2,52.08
+NO,K21,对照组,19,NO,化疗后6个月,2,38.66
+NO,K22,对照组,20,NO,化疗后6个月,2,52.45
+NO,K23,对照组,21,NO,化疗后6个月,2,40.44
+NO,K24,对照组,22,NO,化疗后6个月,2,79.74
+NO,K25,对照组,23,NO,化疗后6个月,2,74.31
+NO,K26,对照组,24,NO,化疗后6个月,2,42.74
+NO,K27,对照组,25,NO,化疗后6个月,2,33.93
+TNF-A,C3,试验组,1,TNF-a,化疗前,0,147.01
+TNF-A,C4,试验组,2,TNF-a,化疗前,0,200.04
+TNF-A,C5,试验组,3,TNF-a,化疗前,0,190.22
+TNF-A,C6,试验组,4,TNF-a,化疗前,0,233.5
+TNF-A,C7,试验组,5,TNF-a,化疗前,0,308.27
+TNF-A,C8,试验组,6,TNF-a,化疗前,0,349.23
+TNF-A,C9,试验组,7,TNF-a,化疗前,0,167.57
+TNF-A,C10,试验组,8,TNF-a,化疗前,0,367.9
+TNF-A,C11,试验组,9,TNF-a,化疗前,0,317.31
+TNF-A,C12,试验组,10,TNF-a,化疗前,0,255.99
+TNF-A,C13,试验组,11,TNF-a,化疗前,0,245.27
+TNF-A,C14,试验组,12,TNF-a,化疗前,0,243.38
+TNF-A,C15,试验组,13,TNF-a,化疗前,0,236.18
+TNF-A,C16,试验组,14,TNF-a,化疗前,0,263.65
+TNF-A,C17,试验组,15,TNF-a,化疗前,0,266.03
+TNF-A,C18,试验组,16,TNF-a,化疗前,0,331.29
+TNF-A,C19,试验组,17,TNF-a,化疗前,0,390.33
+TNF-A,C20,试验组,18,TNF-a,化疗前,0,301.04
+TNF-A,C21,试验组,19,TNF-a,化疗前,0,144.05
+TNF-A,C22,试验组,20,TNF-a,化疗前,0,314.37
+TNF-A,C23,试验组,21,TNF-a,化疗前,0,277.14
+TNF-A,C24,试验组,22,TNF-a,化疗前,0,174.97
+TNF-A,C25,试验组,23,TNF-a,化疗前,0,341.66
+TNF-A,C26,试验组,24,TNF-a,化疗前,0,287.57
+TNF-A,C27,试验组,25,TNF-a,化疗前,0,173.1
+TNF-A,D3,试验组,1,TNF-a,化疗后3个月,1,471.51
+TNF-A,D4,试验组,2,TNF-a,化疗后3个月,1,440.8
+TNF-A,D5,试验组,3,TNF-a,化疗后3个月,1,195.29
+TNF-A,D6,试验组,4,TNF-a,化疗后3个月,1,389.54
+TNF-A,D7,试验组,5,TNF-a,化疗后3个月,1,691.51
+TNF-A,D8,试验组,6,TNF-a,化疗后3个月,1,344.82
+TNF-A,D9,试验组,7,TNF-a,化疗后3个月,1,612.66
+TNF-A,D10,试验组,8,TNF-a,化疗后3个月,1,303.24
+TNF-A,D11,试验组,9,TNF-a,化疗后3个月,1,350.65
+TNF-A,D12,试验组,10,TNF-a,化疗后3个月,1,323.05
+TNF-A,D13,试验组,11,TNF-a,化疗后3个月,1,267.14
+TNF-A,D14,试验组,12,TNF-a,化疗后3个月,1,385.92
+TNF-A,D15,试验组,13,TNF-a,化疗后3个月,1,376.03
+TNF-A,D16,试验组,14,TNF-a,化疗后3个月,1,594.27
+TNF-A,D17,试验组,15,TNF-a,化疗后3个月,1,379.06
+TNF-A,D18,试验组,16,TNF-a,化疗后3个月,1,280.44
+TNF-A,D19,试验组,17,TNF-a,化疗后3个月,1,603.15
+TNF-A,D20,试验组,18,TNF-a,化疗后3个月,1,558.54
+TNF-A,D21,试验组,19,TNF-a,化疗后3个月,1,581.4
+TNF-A,D22,试验组,20,TNF-a,化疗后3个月,1,126.98
+TNF-A,D23,试验组,21,TNF-a,化疗后3个月,1,355.39
+TNF-A,D24,试验组,22,TNF-a,化疗后3个月,1,390.32
+TNF-A,D25,试验组,23,TNF-a,化疗后3个月,1,642.58
+TNF-A,D26,试验组,24,TNF-a,化疗后3个月,1,177.59
+TNF-A,D27,试验组,25,TNF-a,化疗后3个月,1,462.82
+TNF-A,E3,试验组,1,TNF-a,化疗后6个月,2,342.52
+TNF-A,E4,试验组,2,TNF-a,化疗后6个月,2,171.48
+TNF-A,E5,试验组,3,TNF-a,化疗后6个月,2,203
+TNF-A,E6,试验组,4,TNF-a,化疗后6个月,2,224.54
+TNF-A,E7,试验组,5,TNF-a,化疗后6个月,2,548.83
+TNF-A,E8,试验组,6,TNF-a,化疗后6个月,2,268.33
+TNF-A,E9,试验组,7,TNF-a,化疗后6个月,2,303.01
+TNF-A,E10,试验组,8,TNF-a,化疗后6个月,2,533.72
+TNF-A,E11,试验组,9,TNF-a,化疗后6个月,2,154.12
+TNF-A,E12,试验组,10,TNF-a,化疗后6个月,2,431.09
+TNF-A,E13,试验组,11,TNF-a,化疗后6个月,2,190.63
+TNF-A,E14,试验组,12,TNF-a,化疗后6个月,2,598.94
+TNF-A,E15,试验组,13,TNF-a,化疗后6个月,2,338.19
+TNF-A,E16,试验组,14,TNF-a,化疗后6个月,2,298.69
+TNF-A,E17,试验组,15,TNF-a,化疗后6个月,2,320.71
+TNF-A,E18,试验组,16,TNF-a,化疗后6个月,2,138.74
+TNF-A,E19,试验组,17,TNF-a,化疗后6个月,2,292.91
+TNF-A,E20,试验组,18,TNF-a,化疗后6个月,2,468.73
+TNF-A,E21,试验组,19,TNF-a,化疗后6个月,2,311.95
+TNF-A,E22,试验组,20,TNF-a,化疗后6个月,2,106.02
+TNF-A,E23,试验组,21,TNF-a,化疗后6个月,2,225.26
+TNF-A,E24,试验组,22,TNF-a,化疗后6个月,2,298.5
+TNF-A,E25,试验组,23,TNF-a,化疗后6个月,2,325.9
+TNF-A,E26,试验组,24,TNF-a,化疗后6个月,2,346.11
+TNF-A,E27,试验组,25,TNF-a,化疗后6个月,2,102.89
+TNF-A,I3,对照组,1,TNF-a,化疗前,0,234.85
+TNF-A,I4,对照组,2,TNF-a,化疗前,0,391.74
+TNF-A,I5,对照组,3,TNF-a,化疗前,0,94.49
+TNF-A,I6,对照组,4,TNF-a,化疗前,0,406.03
+TNF-A,I7,对照组,5,TNF-a,化疗前,0,274.69
+TNF-A,I8,对照组,6,TNF-a,化疗前,0,320.68
+TNF-A,I9,对照组,7,TNF-a,化疗前,0,135.73
+TNF-A,I10,对照组,8,TNF-a,化疗前,0,210.3
+TNF-A,I11,对照组,9,TNF-a,化疗前,0,231.96
+TNF-A,I12,对照组,10,TNF-a,化疗前,0,280.6
+TNF-A,I13,对照组,11,TNF-a,化疗前,0,135.31
+TNF-A,I14,对照组,12,TNF-a,化疗前,0,284
+TNF-A,I15,对照组,13,TNF-a,化疗前,0,167.06
+TNF-A,I16,对照组,14,TNF-a,化疗前,0,255.85
+TNF-A,I17,对照组,15,TNF-a,化疗前,0,296.55
+TNF-A,I18,对照组,16,TNF-a,化疗前,0,273.96
+TNF-A,I19,对照组,17,TNF-a,化疗前,0,326.42
+TNF-A,I20,对照组,18,TNF-a,化疗前,0,321.1
+TNF-A,I21,对照组,19,TNF-a,化疗前,0,206.07
+TNF-A,I22,对照组,20,TNF-a,化疗前,0,269.1
+TNF-A,I23,对照组,21,TNF-a,化疗前,0,185.7
+TNF-A,I24,对照组,22,TNF-a,化疗前,0,159.5
+TNF-A,I25,对照组,23,TNF-a,化疗前,0,315.46
+TNF-A,I26,对照组,24,TNF-a,化疗前,0,251.26
+TNF-A,I27,对照组,25,TNF-a,化疗前,0,247.45
+TNF-A,J3,对照组,1,TNF-a,化疗后3个月,1,898.75
+TNF-A,J4,对照组,2,TNF-a,化疗后3个月,1,827.46
+TNF-A,J5,对照组,3,TNF-a,化疗后3个月,1,772.43
+TNF-A,J6,对照组,4,TNF-a,化疗后3个月,1,975.11
+TNF-A,J7,对照组,5,TNF-a,化疗后3个月,1,902.95
+TNF-A,J8,对照组,6,TNF-a,化疗后3个月,1,947.56
+TNF-A,J9,对照组,7,TNF-a,化疗后3个月,1,538.11
+TNF-A,J10,对照组,8,TNF-a,化疗后3个月,1,546.85
+TNF-A,J11,对照组,9,TNF-a,化疗后3个月,1,962.02
+TNF-A,J12,对照组,10,TNF-a,化疗后3个月,1,330.6
+TNF-A,J13,对照组,11,TNF-a,化疗后3个月,1,688.06
+TNF-A,J14,对照组,12,TNF-a,化疗后3个月,1,254.71
+TNF-A,J15,对照组,13,TNF-a,化疗后3个月,1,923.38
+TNF-A,J16,对照组,14,TNF-a,化疗后3个月,1,887.62
+TNF-A,J17,对照组,15,TNF-a,化疗后3个月,1,693.83
+TNF-A,J18,对照组,16,TNF-a,化疗后3个月,1,977.62
+TNF-A,J19,对照组,17,TNF-a,化疗后3个月,1,133.68
+TNF-A,J20,对照组,18,TNF-a,化疗后3个月,1,924.44
+TNF-A,J21,对照组,19,TNF-a,化疗后3个月,1,199.86
+TNF-A,J22,对照组,20,TNF-a,化疗后3个月,1,171.29
+TNF-A,J23,对照组,21,TNF-a,化疗后3个月,1,711.57
+TNF-A,J24,对照组,22,TNF-a,化疗后3个月,1,479.98
+TNF-A,J25,对照组,23,TNF-a,化疗后3个月,1,986.23
+TNF-A,J26,对照组,24,TNF-a,化疗后3个月,1,846.02
+TNF-A,J27,对照组,25,TNF-a,化疗后3个月,1,886.72
+TNF-A,K3,对照组,1,TNF-a,化疗后6个月,2,574.74
+TNF-A,K4,对照组,2,TNF-a,化疗后6个月,2,945.5
+TNF-A,K5,对照组,3,TNF-a,化疗后6个月,2,693.29
+TNF-A,K6,对照组,4,TNF-a,化疗后6个月,2,801.9
+TNF-A,K7,对照组,5,TNF-a,化疗后6个月,2,758.49
+TNF-A,K8,对照组,6,TNF-a,化疗后6个月,2,912.65
+TNF-A,K9,对照组,7,TNF-a,化疗后6个月,2,658.47
+TNF-A,K10,对照组,8,TNF-a,化疗后6个月,2,656.18
+TNF-A,K11,对照组,9,TNF-a,化疗后6个月,2,929.1
+TNF-A,K12,对照组,10,TNF-a,化疗后6个月,2,360.27
+TNF-A,K13,对照组,11,TNF-a,化疗后6个月,2,602.67
+TNF-A,K14,对照组,12,TNF-a,化疗后6个月,2,487.99
+TNF-A,K15,对照组,13,TNF-a,化疗后6个月,2,620.94
+TNF-A,K16,对照组,14,TNF-a,化疗后6个月,2,975.34
+TNF-A,K17,对照组,15,TNF-a,化疗后6个月,2,901.85
+TNF-A,K18,对照组,16,TNF-a,化疗后6个月,2,526.26
+TNF-A,K19,对照组,17,TNF-a,化疗后6个月,2,607.69
+TNF-A,K20,对照组,18,TNF-a,化疗后6个月,2,698.74
+TNF-A,K21,对照组,19,TNF-a,化疗后6个月,2,634.52
+TNF-A,K22,对照组,20,TNF-a,化疗后6个月,2,723.41
+TNF-A,K23,对照组,21,TNF-a,化疗后6个月,2,738.1
+TNF-A,K24,对照组,22,TNF-a,化疗后6个月,2,138.99
+TNF-A,K25,对照组,23,TNF-a,化疗后6个月,2,651.74
+TNF-A,K26,对照组,24,TNF-a,化疗后6个月,2,459
+TNF-A,K27,对照组,25,TNF-a,化疗后6个月,2,949.7
