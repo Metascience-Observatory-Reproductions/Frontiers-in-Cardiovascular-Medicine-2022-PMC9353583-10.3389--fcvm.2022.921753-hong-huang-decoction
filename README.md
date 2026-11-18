@@ -11,6 +11,10 @@
 
 Cao S, Xue J, Chen L, Hao Y, Lu M, Feng M, Wang H, Zhou J, Yao C. "Effects of the Chinese herbal medicine Hong Huang decoction, on myocardial injury in breast cancer patients who underwent anthracycline-based chemotherapy". *Frontiers in Cardiovascular Medicine* 9 (2022), article 921753. DOI: [10.3389/fcvm.2022.921753](https://doi.org/10.3389/fcvm.2022.921753). Europe PMC: [PMC9353583](https://europepmc.org/article/PMC/PMC9353583).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `Data_Sheet_1.xlsx` is the article's supplementary material (sheets General, EF and GLS, Myocardial enzym, Inflammatory plasma markers, SOD, NO, TNF-A; labels in Chinese). Each marker has 25 patients per group (试验组 = treatment, 对照组 = placebo) at three times (化疗前 = before chemotherapy, then 3 and 6 months). `data_sheet_1_values.csv` transcribes its 1,500 numeric patient cells.
@@ -230,7 +234,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "This study was supported by a program funded by the National Natural Science Foundation of China (Grant No. 81873305), the peak of academic talent project of Jiangsu Provincial Hospital of traditional Chinese medicine (Grant No. Y2021rc09), a grant from the Natural Science Foundation Project of Jiangsu Province (Grant No. SBK2019042518), and as well as the Postgraduate Research & Practice Innovation Program of Jiangsu Province (Grant No. KYCX22_1921)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
